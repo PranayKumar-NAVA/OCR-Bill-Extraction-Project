@@ -4,19 +4,20 @@ A Python pipeline for preprocessing document images, detecting text with open-so
 
 ## Pipeline flow
 
-
+```text
 data/raw
    -> preprocessing
    -> OCR (RapidOCR, PaddleOCR, EasyOCR)
    -> layout analysis
    -> structured extraction
    -> HTML export
-
+```
 
 Each pipeline run is stored in a new timestamped directory under `outputs/runs/`; results from previous runs are not overwritten.
 
 ## Project structure
 
+```text
 
 ├── data/
 │   └── raw/                     # Original document images
@@ -37,8 +38,8 @@ Each pipeline run is stored in a new timestamped directory under `outputs/runs/`
 ├── OCR_BASICS.md                 # Beginner guide to OCR and the engines
 ├── pipeline.py                  # Runs all stages in sequence
 └── requirements.txt             # Python dependencies
+```
 
-For a beginner-friendly explanation of OCR, bounding boxes, confidence scores, and the three engines, see [OCR_BASICS.md](OCR_BASICS.md).
 
 ## Setup
 
