@@ -1,0 +1,122 @@
+[
+  {
+    "engine": "rapidocr",
+    "image": "Image1.png",
+    "boxes": 66,
+    "lines": 23,
+    "avg_conf": 0.986,
+    "model_load_s": 1.291,
+    "run_s": 11.061,
+    "ram_mb": 113
+  },
+  {
+    "engine": "rapidocr",
+    "image": "Image2.png",
+    "boxes": 107,
+    "lines": 36,
+    "avg_conf": 0.985,
+    "model_load_s": 1.291,
+    "run_s": 8.321,
+    "ram_mb": 114
+  },
+  {
+    "engine": "rapidocr",
+    "image": "Image3.png",
+    "boxes": 188,
+    "lines": 39,
+    "avg_conf": 0.894,
+    "model_load_s": 1.291,
+    "run_s": 10.682,
+    "ram_mb": 109
+  },
+  {
+    "engine": "rapidocr",
+    "image": "Image4.png",
+    "boxes": 87,
+    "lines": 30,
+    "avg_conf": 0.986,
+    "model_load_s": 1.291,
+    "run_s": 7.652,
+    "ram_mb": 115
+  },
+  {
+    "engine": "paddle",
+    "image": "Image1.png",
+    "boxes": 66,
+    "lines": 23,
+    "avg_conf": 0.996,
+    "model_load_s": 18.586,
+    "run_s": 98.806,
+    "ram_mb": 757
+  },
+  {
+    "engine": "paddle",
+    "image": "Image2.png",
+    "boxes": 107,
+    "lines": 36,
+    "avg_conf": 0.997,
+    "model_load_s": 18.586,
+    "run_s": 126.095,
+    "ram_mb": 758
+  },
+  {
+    "engine": "paddle",
+    "image": "Image3.png",
+    "boxes": 195,
+    "lines": 40,
+    "avg_conf": 0.98,
+    "model_load_s": 18.586,
+    "run_s": 159.87,
+    "ram_mb": 743
+  },
+  {
+    "engine": "paddle",
+    "image": "Image4.png",
+    "boxes": 87,
+    "lines": 30,
+    "avg_conf": 0.996,
+    "model_load_s": 18.586,
+    "run_s": 140.41,
+    "ram_mb": 276
+  },
+  {
+    "engine": "easyocr",
+    "image": "Image1.png",
+    "boxes": 67,
+    "lines": 23,
+    "avg_conf": 0.91,
+    "model_load_s": 4.699,
+    "run_s": 86.774,
+    "ram_mb": 591
+  },
+  {
+    "engine": "easyocr",
+    "image": "Image2.png",
+    "boxes": 108,
+    "lines": 36,
+    "avg_conf": 0.901,
+    "model_load_s": 4.699,
+    "run_s": 58.893,
+    "ram_mb": 599
+  },
+  {
+    "engine": "easyocr",
+    "image": "Image3.png",
+    "boxes": 170,
+    "lines": 38,
+    "avg_conf": 0.128,
+    "model_load_s": 4.699,
+    "run_s": 52.07,
+    "ram_mb": 595
+  },
+  {
+    "engine": "easyocr",
+    "image": "Image4.png",
+    "boxes": 87,
+    "lines": 30,
+    "avg_conf": 0.906,
+    "model_load_s": 4.699,
+    "run_s": 115.942,
+    "ram_mb": 601
+  }
+]

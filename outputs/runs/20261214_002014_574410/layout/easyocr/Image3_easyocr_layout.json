@@ -1,0 +1,3696 @@
+{
+    "source": {
+        "layout_file": "Image3.json",
+        "ocr_json_file": "Image3.json",
+        "ocr_model": "easyocr"
+    },
+    "metadata": {
+        "model": "easyocr",
+        "total_detections": 170,
+        "total_lines": 38,
+        "total_blocks": 2,
+        "total_potential_tables": 2,
+        "average_confidence": null,
+        "confidence_available": false
+    },
+    "detections": [
+        {
+            "id": 1,
+            "text": "ORACLE",
+            "confidence": null,
+            "bbox": {
+                "x1": 42.0,
+                "y1": 43.0,
+                "x2": 317.0,
+                "y2": 95.0,
+                "width": 275.0,
+                "height": 52.0
+            },
+            "center": {
+                "x": 179.5,
+                "y": 69.0
+            }
+        },
+        {
+            "id": 2,
+            "text": "Pick List",
+            "confidence": null,
+            "bbox": {
+                "x1": 549.0,
+                "y1": 50.0,
+                "x2": 699.0,
+                "y2": 94.0,
+                "width": 150.0,
+                "height": 44.0
+            },
+            "center": {
+                "x": 624.0,
+                "y": 72.0
+            }
+        },
+        {
+            "id": 3,
+            "text": "All Accepted Items",
+            "confidence": null,
+            "bbox": {
+                "x1": 716.0,
+                "y1": 49.0,
+                "x2": 1022.0,
+                "y2": 101.0,
+                "width": 306.0,
+                "height": 52.0
+            },
+            "center": {
+                "x": 869.0,
+                "y": 75.0
+            }
+        },
+        {
+            "id": 4,
+            "text": "Crde: Type: Octvery",
+            "confidence": null,
+            "bbox": {
+                "x1": 57.0,
+                "y1": 151.0,
+                "x2": 287.0,
+                "y2": 187.0,
+                "width": 230.0,
+                "height": 36.0
+            },
+            "center": {
+                "x": 172.0,
+                "y": 169.0
+            }
+        },
+        {
+            "id": 5,
+            "text": "sheproVeted",
+            "confidence": null,
+            "bbox": {
+                "x1": 56.0,
+                "y1": 184.0,
+                "x2": 232.0,
+                "y2": 216.0,
+                "width": 176.0,
+                "height": 32.0
+            },
+            "center": {
+                "x": 144.0,
+                "y": 200.0
+            }
+        },
+        {
+            "id": 6,
+            "text": "Iem Id",
+            "confidence": null,
+            "bbox": {
+                "x1": 246.0,
+                "y1": 186.0,
+                "x2": 324.0,
+                "y2": 210.0,
+                "width": 78.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 285.0,
+                "y": 198.0
+            }
+        },
+        {
+            "id": 7,
+            "text": "Dexnpuon",
+            "confidence": null,
+            "bbox": {
+                "x1": 349.0,
+                "y1": 183.0,
+                "x2": 468.0,
+                "y2": 215.0,
+                "width": 119.0,
+                "height": 32.0
+            },
+            "center": {
+                "x": 408.5,
+                "y": 199.0
+            }
+        },
+        {
+            "id": 8,
+            "text": "S",
+            "confidence": null,
+            "bbox": {
+                "x1": 694.0,
+                "y1": 184.0,
+                "x2": 752.0,
+                "y2": 214.0,
+                "width": 58.0,
+                "height": 30.0
+            },
+            "center": {
+                "x": 723.0,
+                "y": 199.0
+            }
+        },
+        {
+            "id": 9,
+            "text": "0m31k",
+            "confidence": null,
+            "bbox": {
+                "x1": 792.0,
+                "y1": 184.0,
+                "x2": 902.0,
+                "y2": 210.0,
+                "width": 110.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 847.0,
+                "y": 197.0
+            }
+        },
+        {
+            "id": 10,
+            "text": "Drpaiert",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 184.0,
+                "x2": 1048.0,
+                "y2": 212.0,
+                "width": 122.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 987.0,
+                "y": 198.0
+            }
+        },
+        {
+            "id": 11,
+            "text": "Gdei ID",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 184.0,
+                "x2": 1158.0,
+                "y2": 212.0,
+                "width": 92.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1112.0,
+                "y": 198.0
+            }
+        },
+        {
+            "id": 12,
+            "text": "Rereaejdak",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 184.0,
+                "x2": 1382.0,
+                "y2": 212.0,
+                "width": 152.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1306.0,
+                "y": 198.0
+            }
+        },
+        {
+            "id": 13,
+            "text": "qujntity",
+            "confidence": null,
+            "bbox": {
+                "x1": 1417.0,
+                "y1": 183.0,
+                "x2": 1508.0,
+                "y2": 214.0,
+                "width": 91.0,
+                "height": 31.0
+            },
+            "center": {
+                "x": 1462.5,
+                "y": 198.5
+            }
+        },
+        {
+            "id": 14,
+            "text": "Ups Secomt",
+            "confidence": null,
+            "bbox": {
+                "x1": 58.0,
+                "y1": 212.0,
+                "x2": 168.0,
+                "y2": 240.0,
+                "width": 110.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 113.0,
+                "y": 226.0
+            }
+        },
+        {
+            "id": 15,
+            "text": "4",
+            "confidence": null,
+            "bbox": {
+                "x1": 200.0,
+                "y1": 214.0,
+                "x2": 232.0,
+                "y2": 238.0,
+                "width": 32.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 216.0,
+                "y": 226.0
+            }
+        },
+        {
+            "id": 16,
+            "text": "Hoa",
+            "confidence": null,
+            "bbox": {
+                "x1": 246.0,
+                "y1": 214.0,
+                "x2": 294.0,
+                "y2": 238.0,
+                "width": 48.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 270.0,
+                "y": 226.0
+            }
+        },
+        {
+            "id": 17,
+            "text": "Demhie Cap SueIVl 0re38",
+            "confidence": null,
+            "bbox": {
+                "x1": 352.0,
+                "y1": 212.0,
+                "x2": 636.0,
+                "y2": 238.0,
+                "width": 284.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 494.0,
+                "y": 225.0
+            }
+        },
+        {
+            "id": 18,
+            "text": "To",
+            "confidence": null,
+            "bbox": {
+                "x1": 927.0,
+                "y1": 215.0,
+                "x2": 981.0,
+                "y2": 235.0,
+                "width": 54.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 225.0
+            }
+        },
+        {
+            "id": 19,
+            "text": "Oicolcoia",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 212.0,
+                "x2": 1202.0,
+                "y2": 238.0,
+                "width": 136.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1134.0,
+                "y": 225.0
+            }
+        },
+        {
+            "id": 20,
+            "text": "Buis",
+            "confidence": null,
+            "bbox": {
+                "x1": 1232.0,
+                "y1": 214.0,
+                "x2": 1298.0,
+                "y2": 238.0,
+                "width": 66.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 226.0
+            }
+        },
+        {
+            "id": 21,
+            "text": "Hos",
+            "confidence": null,
+            "bbox": {
+                "x1": 246.0,
+                "y1": 238.0,
+                "x2": 294.0,
+                "y2": 262.0,
+                "width": 48.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 270.0,
+                "y": 250.0
+            }
+        },
+        {
+            "id": 22,
+            "text": "PEASHNI ICP JeRseyORESS",
+            "confidence": null,
+            "bbox": {
+                "x1": 349.0,
+                "y1": 236.0,
+                "x2": 624.0,
+                "y2": 262.0,
+                "width": 275.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 486.5,
+                "y": 249.0
+            }
+        },
+        {
+            "id": 23,
+            "text": "30",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 238.0,
+                "x2": 982.0,
+                "y2": 262.0,
+                "width": 56.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 250.0
+            }
+        },
+        {
+            "id": 24,
+            "text": "059 *0i00122",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 238.0,
+                "x2": 1204.0,
+                "y2": 262.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 250.0
+            }
+        },
+        {
+            "id": 25,
+            "text": "6via",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 238.0,
+                "x2": 1300.0,
+                "y2": 262.0,
+                "width": 70.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 250.0
+            }
+        },
+        {
+            "id": 26,
+            "text": "Joul",
+            "confidence": null,
+            "bbox": {
+                "x1": 1336.0,
+                "y1": 264.0,
+                "x2": 1394.0,
+                "y2": 290.0,
+                "width": 58.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1365.0,
+                "y": 277.0
+            }
+        },
+        {
+            "id": 27,
+            "text": "Lsps [ 9rni",
+            "confidence": null,
+            "bbox": {
+                "x1": 58.0,
+                "y1": 290.0,
+                "x2": 222.0,
+                "y2": 316.0,
+                "width": 164.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 140.0,
+                "y": 303.0
+            }
+        },
+        {
+            "id": 28,
+            "text": "idt",
+            "confidence": null,
+            "bbox": {
+                "x1": 244.0,
+                "y1": 290.0,
+                "x2": 312.0,
+                "y2": 314.0,
+                "width": 68.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 278.0,
+                "y": 302.0
+            }
+        },
+        {
+            "id": 29,
+            "text": "[xt { [to3643",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 290.0,
+                "x2": 496.0,
+                "y2": 314.0,
+                "width": 146.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 423.0,
+                "y": 302.0
+            }
+        },
+        {
+            "id": 30,
+            "text": "Jxo",
+            "confidence": null,
+            "bbox": {
+                "x1": 692.0,
+                "y1": 290.0,
+                "x2": 760.0,
+                "y2": 314.0,
+                "width": 68.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 726.0,
+                "y": 302.0
+            }
+        },
+        {
+            "id": 31,
+            "text": "Cbuck",
+            "confidence": null,
+            "bbox": {
+                "x1": 790.0,
+                "y1": 290.0,
+                "x2": 906.0,
+                "y2": 314.0,
+                "width": 116.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 848.0,
+                "y": 302.0
+            }
+        },
+        {
+            "id": 32,
+            "text": "7o",
+            "confidence": null,
+            "bbox": {
+                "x1": 927.0,
+                "y1": 293.0,
+                "x2": 963.0,
+                "y2": 313.0,
+                "width": 36.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 945.0,
+                "y": 303.0
+            }
+        },
+        {
+            "id": 33,
+            "text": "0ioroicoian",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 290.0,
+                "x2": 1202.0,
+                "y2": 314.0,
+                "width": 136.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1134.0,
+                "y": 302.0
+            }
+        },
+        {
+            "id": 34,
+            "text": "ue",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 290.0,
+                "x2": 1300.0,
+                "y2": 314.0,
+                "width": 70.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 302.0
+            }
+        },
+        {
+            "id": 35,
+            "text": "Toul",
+            "confidence": null,
+            "bbox": {
+                "x1": 1336.0,
+                "y1": 340.0,
+                "x2": 1394.0,
+                "y2": 366.0,
+                "width": 58.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1365.0,
+                "y": 353.0
+            }
+        },
+        {
+            "id": 36,
+            "text": "Lsps PJreinor",
+            "confidence": null,
+            "bbox": {
+                "x1": 58.0,
+                "y1": 366.0,
+                "x2": 212.0,
+                "y2": 392.0,
+                "width": 154.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 135.0,
+                "y": 379.0
+            }
+        },
+        {
+            "id": 37,
+            "text": "Joa",
+            "confidence": null,
+            "bbox": {
+                "x1": 246.0,
+                "y1": 368.0,
+                "x2": 292.0,
+                "y2": 392.0,
+                "width": 46.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 269.0,
+                "y": 380.0
+            }
+        },
+        {
+            "id": 38,
+            "text": "BKMIIE ONSLEVL OALS:",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 366.0,
+                "x2": 636.0,
+                "y2": 392.0,
+                "width": 286.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 493.0,
+                "y": 379.0
+            }
+        },
+        {
+            "id": 39,
+            "text": "8o",
+            "confidence": null,
+            "bbox": {
+                "x1": 927.0,
+                "y1": 369.0,
+                "x2": 981.0,
+                "y2": 389.0,
+                "width": 54.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 379.0
+            }
+        },
+        {
+            "id": 40,
+            "text": "070 oiat",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 368.0,
+                "x2": 1204.0,
+                "y2": 392.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 380.0
+            }
+        },
+        {
+            "id": 41,
+            "text": "E2a",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 368.0,
+                "x2": 1298.0,
+                "y2": 392.0,
+                "width": 68.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1264.0,
+                "y": 380.0
+            }
+        },
+        {
+            "id": 42,
+            "text": "1u",
+            "confidence": null,
+            "bbox": {
+                "x1": 246.0,
+                "y1": 392.0,
+                "x2": 292.0,
+                "y2": 416.0,
+                "width": 46.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 269.0,
+                "y": 404.0
+            }
+        },
+        {
+            "id": 43,
+            "text": "BmIic C#RLLML 64L};",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 392.0,
+                "x2": 636.0,
+                "y2": 416.0,
+                "width": 286.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 493.0,
+                "y": 404.0
+            }
+        },
+        {
+            "id": 44,
+            "text": "2",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 392.0,
+                "x2": 982.0,
+                "y2": 416.0,
+                "width": 56.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 404.0
+            }
+        },
+        {
+            "id": 45,
+            "text": "0 ur ooiz1",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 392.0,
+                "x2": 1204.0,
+                "y2": 416.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 404.0
+            }
+        },
+        {
+            "id": 46,
+            "text": "2ia",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 392.0,
+                "x2": 1300.0,
+                "y2": 416.0,
+                "width": 70.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 404.0
+            }
+        },
+        {
+            "id": 47,
+            "text": "Toul",
+            "confidence": null,
+            "bbox": {
+                "x1": 1336.0,
+                "y1": 418.0,
+                "x2": 1394.0,
+                "y2": 444.0,
+                "width": 58.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1365.0,
+                "y": 431.0
+            }
+        },
+        {
+            "id": 48,
+            "text": "Lst> Petty Hat",
+            "confidence": null,
+            "bbox": {
+                "x1": 56.0,
+                "y1": 444.0,
+                "x2": 212.0,
+                "y2": 472.0,
+                "width": 156.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 134.0,
+                "y": 458.0
+            }
+        },
+        {
+            "id": 49,
+            "text": "Ju",
+            "confidence": null,
+            "bbox": {
+                "x1": 247.0,
+                "y1": 447.0,
+                "x2": 291.0,
+                "y2": 467.0,
+                "width": 44.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 269.0,
+                "y": 457.0
+            }
+        },
+        {
+            "id": 50,
+            "text": "PKmIi C#EEVLDUES:",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 446.0,
+                "x2": 636.0,
+                "y2": 470.0,
+                "width": 286.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 493.0,
+                "y": 458.0
+            }
+        },
+        {
+            "id": 51,
+            "text": "D",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 444.0,
+                "x2": 982.0,
+                "y2": 468.0,
+                "width": 56.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 456.0
+            }
+        },
+        {
+            "id": 52,
+            "text": "0720*001zta",
+            "confidence": null,
+            "bbox": {
+                "x1": 1065.0,
+                "y1": 446.0,
+                "x2": 1203.0,
+                "y2": 470.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1134.0,
+                "y": 458.0
+            }
+        },
+        {
+            "id": 53,
+            "text": "32ia",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 446.0,
+                "x2": 1298.0,
+                "y2": 470.0,
+                "width": 68.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1264.0,
+                "y": 458.0
+            }
+        },
+        {
+            "id": 54,
+            "text": "Juj:",
+            "confidence": null,
+            "bbox": {
+                "x1": 249.0,
+                "y1": 471.0,
+                "x2": 291.0,
+                "y2": 491.0,
+                "width": 42.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 270.0,
+                "y": 481.0
+            }
+        },
+        {
+            "id": 55,
+            "text": "DJMC\" JLaSLYDuLe:",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 470.0,
+                "x2": 624.0,
+                "y2": 494.0,
+                "width": 274.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 487.0,
+                "y": 482.0
+            }
+        },
+        {
+            "id": 56,
+            "text": "Eo",
+            "confidence": null,
+            "bbox": {
+                "x1": 927.0,
+                "y1": 471.0,
+                "x2": 981.0,
+                "y2": 491.0,
+                "width": 54.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 481.0
+            }
+        },
+        {
+            "id": 57,
+            "text": "07280'001zt",
+            "confidence": null,
+            "bbox": {
+                "x1": 1065.0,
+                "y1": 470.0,
+                "x2": 1203.0,
+                "y2": 494.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1134.0,
+                "y": 482.0
+            }
+        },
+        {
+            "id": 58,
+            "text": "E2ia",
+            "confidence": null,
+            "bbox": {
+                "x1": 1232.0,
+                "y1": 470.0,
+                "x2": 1298.0,
+                "y2": 494.0,
+                "width": 66.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 482.0
+            }
+        },
+        {
+            "id": 59,
+            "text": "J:",
+            "confidence": null,
+            "bbox": {
+                "x1": 248.0,
+                "y1": 494.0,
+                "x2": 294.0,
+                "y2": 518.0,
+                "width": 46.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 271.0,
+                "y": 506.0
+            }
+        },
+        {
+            "id": 60,
+            "text": "ROlleLLvL # LAIRDRL%;",
+            "confidence": null,
+            "bbox": {
+                "x1": 352.0,
+                "y1": 494.0,
+                "x2": 638.0,
+                "y2": 518.0,
+                "width": 286.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 495.0,
+                "y": 506.0
+            }
+        },
+        {
+            "id": 61,
+            "text": "2m",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 494.0,
+                "x2": 982.0,
+                "y2": 518.0,
+                "width": 56.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 506.0
+            }
+        },
+        {
+            "id": 62,
+            "text": "0*r oo1zts",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 494.0,
+                "x2": 1204.0,
+                "y2": 518.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 506.0
+            }
+        },
+        {
+            "id": 63,
+            "text": "Era",
+            "confidence": null,
+            "bbox": {
+                "x1": 1232.0,
+                "y1": 494.0,
+                "x2": 1298.0,
+                "y2": 518.0,
+                "width": 66.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 506.0
+            }
+        },
+        {
+            "id": 64,
+            "text": "Joa",
+            "confidence": null,
+            "bbox": {
+                "x1": 246.0,
+                "y1": 518.0,
+                "x2": 294.0,
+                "y2": 542.0,
+                "width": 48.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 270.0,
+                "y": 530.0
+            }
+        },
+        {
+            "id": 65,
+            "text": "RD_l :cgVI S#IAIRDR5%:",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 518.0,
+                "x2": 638.0,
+                "y2": 542.0,
+                "width": 288.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 494.0,
+                "y": 530.0
+            }
+        },
+        {
+            "id": 66,
+            "text": "3m",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 518.0,
+                "x2": 982.0,
+                "y2": 542.0,
+                "width": 56.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 530.0
+            }
+        },
+        {
+            "id": 67,
+            "text": "03o iooizts",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 518.0,
+                "x2": 1204.0,
+                "y2": 542.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 530.0
+            }
+        },
+        {
+            "id": 68,
+            "text": "Ez1a",
+            "confidence": null,
+            "bbox": {
+                "x1": 1232.0,
+                "y1": 518.0,
+                "x2": 1300.0,
+                "y2": 542.0,
+                "width": 68.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1266.0,
+                "y": 530.0
+            }
+        },
+        {
+            "id": 69,
+            "text": "Tolal",
+            "confidence": null,
+            "bbox": {
+                "x1": 1336.0,
+                "y1": 544.0,
+                "x2": 1394.0,
+                "y2": 570.0,
+                "width": 58.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1365.0,
+                "y": 557.0
+            }
+        },
+        {
+            "id": 70,
+            "text": "Crde: Type: Trans{er Pickup",
+            "confidence": null,
+            "bbox": {
+                "x1": 58.0,
+                "y1": 573.0,
+                "x2": 368.0,
+                "y2": 606.0,
+                "width": 310.0,
+                "height": 33.0
+            },
+            "center": {
+                "x": 213.0,
+                "y": 589.5
+            }
+        },
+        {
+            "id": 71,
+            "text": "ShioroVctteo",
+            "confidence": null,
+            "bbox": {
+                "x1": 56.0,
+                "y1": 604.0,
+                "x2": 232.0,
+                "y2": 636.0,
+                "width": 176.0,
+                "height": 32.0
+            },
+            "center": {
+                "x": 144.0,
+                "y": 620.0
+            }
+        },
+        {
+            "id": 72,
+            "text": "Kcm ID",
+            "confidence": null,
+            "bbox": {
+                "x1": 246.0,
+                "y1": 606.0,
+                "x2": 326.0,
+                "y2": 634.0,
+                "width": 80.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 286.0,
+                "y": 620.0
+            }
+        },
+        {
+            "id": 73,
+            "text": "Dczcnpton",
+            "confidence": null,
+            "bbox": {
+                "x1": 349.0,
+                "y1": 603.0,
+                "x2": 468.0,
+                "y2": 635.0,
+                "width": 119.0,
+                "height": 32.0
+            },
+            "center": {
+                "x": 408.5,
+                "y": 619.0
+            }
+        },
+        {
+            "id": 74,
+            "text": "Sic",
+            "confidence": null,
+            "bbox": {
+                "x1": 692.0,
+                "y1": 604.0,
+                "x2": 750.0,
+                "y2": 632.0,
+                "width": 58.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 721.0,
+                "y": 618.0
+            }
+        },
+        {
+            "id": 75,
+            "text": "Dneikn",
+            "confidence": null,
+            "bbox": {
+                "x1": 792.0,
+                "y1": 604.0,
+                "x2": 902.0,
+                "y2": 632.0,
+                "width": 110.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 847.0,
+                "y": 618.0
+            }
+        },
+        {
+            "id": 76,
+            "text": "Dcpaitcct",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 604.0,
+                "x2": 1048.0,
+                "y2": 632.0,
+                "width": 122.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 987.0,
+                "y": 618.0
+            }
+        },
+        {
+            "id": 77,
+            "text": "Crdct ID",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 604.0,
+                "x2": 1160.0,
+                "y2": 634.0,
+                "width": 94.0,
+                "height": 30.0
+            },
+            "center": {
+                "x": 1113.0,
+                "y": 619.0
+            }
+        },
+        {
+            "id": 78,
+            "text": "Rercarddak",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 604.0,
+                "x2": 1382.0,
+                "y2": 632.0,
+                "width": 152.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1306.0,
+                "y": 618.0
+            }
+        },
+        {
+            "id": 79,
+            "text": "Qujntity",
+            "confidence": null,
+            "bbox": {
+                "x1": 1415.0,
+                "y1": 603.0,
+                "x2": 1508.0,
+                "y2": 634.0,
+                "width": 93.0,
+                "height": 31.0
+            },
+            "center": {
+                "x": 1461.5,
+                "y": 618.5
+            }
+        },
+        {
+            "id": 80,
+            "text": "1m}",
+            "confidence": null,
+            "bbox": {
+                "x1": 248.0,
+                "y1": 634.0,
+                "x2": 294.0,
+                "y2": 658.0,
+                "width": 46.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 271.0,
+                "y": 646.0
+            }
+        },
+        {
+            "id": 81,
+            "text": "Conton ErseyTcredd3css",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 630.0,
+                "x2": 644.0,
+                "y2": 659.0,
+                "width": 294.0,
+                "height": 29.0
+            },
+            "center": {
+                "x": 497.0,
+                "y": 644.5
+            }
+        },
+        {
+            "id": 82,
+            "text": "R;",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 634.0,
+                "x2": 984.0,
+                "y2": 658.0,
+                "width": 58.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 955.0,
+                "y": 646.0
+            }
+        },
+        {
+            "id": 83,
+            "text": "030*10d1311",
+            "confidence": null,
+            "bbox": {
+                "x1": 1065.0,
+                "y1": 630.0,
+                "x2": 1202.0,
+                "y2": 658.0,
+                "width": 137.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1133.5,
+                "y": 644.0
+            }
+        },
+        {
+            "id": 84,
+            "text": "g",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 634.0,
+                "x2": 1300.0,
+                "y2": 658.0,
+                "width": 70.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 646.0
+            }
+        },
+        {
+            "id": 85,
+            "text": "Jmr",
+            "confidence": null,
+            "bbox": {
+                "x1": 249.0,
+                "y1": 659.0,
+                "x2": 291.0,
+                "y2": 679.0,
+                "width": 42.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 270.0,
+                "y": 669.0
+            }
+        },
+        {
+            "id": 86,
+            "text": "Cotton Ers yTeredoRcSS",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 655.0,
+                "x2": 644.0,
+                "y2": 683.0,
+                "width": 294.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 497.0,
+                "y": 669.0
+            }
+        },
+        {
+            "id": 87,
+            "text": "Kos",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 658.0,
+                "x2": 984.0,
+                "y2": 682.0,
+                "width": 58.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 955.0,
+                "y": 670.0
+            }
+        },
+        {
+            "id": 88,
+            "text": "0500igoiii",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 656.0,
+                "x2": 1202.0,
+                "y2": 682.0,
+                "width": 136.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1134.0,
+                "y": 669.0
+            }
+        },
+        {
+            "id": 89,
+            "text": "es",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 658.0,
+                "x2": 1298.0,
+                "y2": 682.0,
+                "width": 68.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1264.0,
+                "y": 670.0
+            }
+        },
+        {
+            "id": 90,
+            "text": "10(",
+            "confidence": null,
+            "bbox": {
+                "x1": 249.0,
+                "y1": 683.0,
+                "x2": 293.0,
+                "y2": 703.0,
+                "width": 44.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 271.0,
+                "y": 693.0
+            }
+        },
+        {
+            "id": 91,
+            "text": "Brmhiieoip SleeveoresS",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 682.0,
+                "x2": 636.0,
+                "y2": 706.0,
+                "width": 286.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 493.0,
+                "y": 694.0
+            }
+        },
+        {
+            "id": 92,
+            "text": "Xo",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 682.0,
+                "x2": 982.0,
+                "y2": 706.0,
+                "width": 56.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 694.0
+            }
+        },
+        {
+            "id": 93,
+            "text": "059x'0di2t}",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 680.0,
+                "x2": 1204.0,
+                "y2": 706.0,
+                "width": 138.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 693.0
+            }
+        },
+        {
+            "id": 94,
+            "text": "ees",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 682.0,
+                "x2": 1298.0,
+                "y2": 706.0,
+                "width": 68.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1264.0,
+                "y": 694.0
+            }
+        },
+        {
+            "id": 95,
+            "text": "3e1ot",
+            "confidence": null,
+            "bbox": {
+                "x1": 246.0,
+                "y1": 706.0,
+                "x2": 312.0,
+                "y2": 730.0,
+                "width": 66.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 279.0,
+                "y": 718.0
+            }
+        },
+        {
+            "id": 96,
+            "text": "676 $ TteSir",
+            "confidence": null,
+            "bbox": {
+                "x1": 352.0,
+                "y1": 706.0,
+                "x2": 496.0,
+                "y2": 730.0,
+                "width": 144.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 424.0,
+                "y": 718.0
+            }
+        },
+        {
+            "id": 97,
+            "text": "Sxo",
+            "confidence": null,
+            "bbox": {
+                "x1": 694.0,
+                "y1": 706.0,
+                "x2": 760.0,
+                "y2": 730.0,
+                "width": 66.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 727.0,
+                "y": 718.0
+            }
+        },
+        {
+            "id": 98,
+            "text": "CEUc",
+            "confidence": null,
+            "bbox": {
+                "x1": 790.0,
+                "y1": 706.0,
+                "x2": 906.0,
+                "y2": 730.0,
+                "width": 116.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 848.0,
+                "y": 718.0
+            }
+        },
+        {
+            "id": 99,
+            "text": "70",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 706.0,
+                "x2": 964.0,
+                "y2": 730.0,
+                "width": 38.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 945.0,
+                "y": 718.0
+            }
+        },
+        {
+            "id": 100,
+            "text": "050 00i21o",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 706.0,
+                "x2": 1204.0,
+                "y2": 730.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 718.0
+            }
+        },
+        {
+            "id": 101,
+            "text": "616",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 706.0,
+                "x2": 1300.0,
+                "y2": 730.0,
+                "width": 70.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 718.0
+            }
+        },
+        {
+            "id": 102,
+            "text": "835",
+            "confidence": null,
+            "bbox": {
+                "x1": 790.0,
+                "y1": 730.0,
+                "x2": 852.0,
+                "y2": 754.0,
+                "width": 62.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 821.0,
+                "y": 742.0
+            }
+        },
+        {
+            "id": 103,
+            "text": "Jo",
+            "confidence": null,
+            "bbox": {
+                "x1": 248.0,
+                "y1": 754.0,
+                "x2": 292.0,
+                "y2": 778.0,
+                "width": 44.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 270.0,
+                "y": 766.0
+            }
+        },
+        {
+            "id": 104,
+            "text": "Bimhie Ce Seeveoress",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 754.0,
+                "x2": 638.0,
+                "y2": 778.0,
+                "width": 288.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 494.0,
+                "y": 766.0
+            }
+        },
+        {
+            "id": 105,
+            "text": "K",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 754.0,
+                "x2": 982.0,
+                "y2": 778.0,
+                "width": 56.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 766.0
+            }
+        },
+        {
+            "id": 106,
+            "text": "0rioi",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 754.0,
+                "x2": 1204.0,
+                "y2": 778.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 766.0
+            }
+        },
+        {
+            "id": 107,
+            "text": "6416",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 754.0,
+                "x2": 1300.0,
+                "y2": 778.0,
+                "width": 70.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 766.0
+            }
+        },
+        {
+            "id": 108,
+            "text": "J(us",
+            "confidence": null,
+            "bbox": {
+                "x1": 248.0,
+                "y1": 778.0,
+                "x2": 294.0,
+                "y2": 802.0,
+                "width": 46.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 271.0,
+                "y": 790.0
+            }
+        },
+        {
+            "id": 109,
+            "text": "#AYNIIC Jersey ovess",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 778.0,
+                "x2": 624.0,
+                "y2": 802.0,
+                "width": 274.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 487.0,
+                "y": 790.0
+            }
+        },
+        {
+            "id": 110,
+            "text": "8",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 778.0,
+                "x2": 982.0,
+                "y2": 802.0,
+                "width": 56.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 790.0
+            }
+        },
+        {
+            "id": 111,
+            "text": "0 *oicuia",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 778.0,
+                "x2": 1204.0,
+                "y2": 802.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 790.0
+            }
+        },
+        {
+            "id": 112,
+            "text": "0158",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 778.0,
+                "x2": 1298.0,
+                "y2": 802.0,
+                "width": 68.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1264.0,
+                "y": 790.0
+            }
+        },
+        {
+            "id": 113,
+            "text": "on}",
+            "confidence": null,
+            "bbox": {
+                "x1": 249.0,
+                "y1": 805.0,
+                "x2": 291.0,
+                "y2": 825.0,
+                "width": 42.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 270.0,
+                "y": 815.0
+            }
+        },
+        {
+            "id": 114,
+            "text": "Conon Eh*t ieieddres:",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 802.0,
+                "x2": 644.0,
+                "y2": 826.0,
+                "width": 294.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 497.0,
+                "y": 814.0
+            }
+        },
+        {
+            "id": 115,
+            "text": "3s",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 802.0,
+                "x2": 982.0,
+                "y2": 826.0,
+                "width": 56.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 814.0
+            }
+        },
+        {
+            "id": 116,
+            "text": "09%iooian",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 802.0,
+                "x2": 1204.0,
+                "y2": 828.0,
+                "width": 138.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 815.0
+            }
+        },
+        {
+            "id": 117,
+            "text": "Bvie",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 802.0,
+                "x2": 1298.0,
+                "y2": 828.0,
+                "width": 68.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1264.0,
+                "y": 815.0
+            }
+        },
+        {
+            "id": 118,
+            "text": "3840t",
+            "confidence": null,
+            "bbox": {
+                "x1": 247.0,
+                "y1": 829.0,
+                "x2": 311.0,
+                "y2": 849.0,
+                "width": 64.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 279.0,
+                "y": 839.0
+            }
+        },
+        {
+            "id": 119,
+            "text": "640 $",
+            "confidence": null,
+            "bbox": {
+                "x1": 352.0,
+                "y1": 828.0,
+                "x2": 420.0,
+                "y2": 852.0,
+                "width": 68.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 386.0,
+                "y": 840.0
+            }
+        },
+        {
+            "id": 120,
+            "text": "3",
+            "confidence": null,
+            "bbox": {
+                "x1": 450.0,
+                "y1": 828.0,
+                "x2": 496.0,
+                "y2": 852.0,
+                "width": 46.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 473.0,
+                "y": 840.0
+            }
+        },
+        {
+            "id": 121,
+            "text": "Sxol",
+            "confidence": null,
+            "bbox": {
+                "x1": 694.0,
+                "y1": 828.0,
+                "x2": 760.0,
+                "y2": 852.0,
+                "width": 66.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 727.0,
+                "y": 840.0
+            }
+        },
+        {
+            "id": 122,
+            "text": "CElAcr",
+            "confidence": null,
+            "bbox": {
+                "x1": 791.0,
+                "y1": 829.0,
+                "x2": 905.0,
+                "y2": 849.0,
+                "width": 114.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 848.0,
+                "y": 839.0
+            }
+        },
+        {
+            "id": 123,
+            "text": "78",
+            "confidence": null,
+            "bbox": {
+                "x1": 927.0,
+                "y1": 829.0,
+                "x2": 963.0,
+                "y2": 849.0,
+                "width": 36.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 945.0,
+                "y": 839.0
+            }
+        },
+        {
+            "id": 124,
+            "text": "0 ootcoiay",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 826.0,
+                "x2": 1204.0,
+                "y2": 852.0,
+                "width": 138.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 839.0
+            }
+        },
+        {
+            "id": 125,
+            "text": "B5le",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 828.0,
+                "x2": 1300.0,
+                "y2": 852.0,
+                "width": 70.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 840.0
+            }
+        },
+        {
+            "id": 126,
+            "text": "0",
+            "confidence": null,
+            "bbox": {
+                "x1": 793.0,
+                "y1": 855.0,
+                "x2": 849.0,
+                "y2": 873.0,
+                "width": 56.0,
+                "height": 18.0
+            },
+            "center": {
+                "x": 821.0,
+                "y": 864.0
+            }
+        },
+        {
+            "id": 127,
+            "text": "Jm)",
+            "confidence": null,
+            "bbox": {
+                "x1": 249.0,
+                "y1": 877.0,
+                "x2": 293.0,
+                "y2": 897.0,
+                "width": 44.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 271.0,
+                "y": 887.0
+            }
+        },
+        {
+            "id": 128,
+            "text": "JE Yinist*aRt Drls;",
+            "confidence": null,
+            "bbox": {
+                "x1": 353.0,
+                "y1": 877.0,
+                "x2": 571.0,
+                "y2": 897.0,
+                "width": 218.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 462.0,
+                "y": 887.0
+            }
+        },
+        {
+            "id": 129,
+            "text": "Co",
+            "confidence": null,
+            "bbox": {
+                "x1": 927.0,
+                "y1": 877.0,
+                "x2": 981.0,
+                "y2": 897.0,
+                "width": 54.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 887.0
+            }
+        },
+        {
+            "id": 130,
+            "text": "0 {oicoian",
+            "confidence": null,
+            "bbox": {
+                "x1": 1067.0,
+                "y1": 877.0,
+                "x2": 1203.0,
+                "y2": 897.0,
+                "width": 136.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 887.0
+            }
+        },
+        {
+            "id": 131,
+            "text": "Ela",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 876.0,
+                "x2": 1300.0,
+                "y2": 900.0,
+                "width": 70.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 888.0
+            }
+        },
+        {
+            "id": 132,
+            "text": "No;",
+            "confidence": null,
+            "bbox": {
+                "x1": 247.0,
+                "y1": 901.0,
+                "x2": 293.0,
+                "y2": 921.0,
+                "width": 46.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 270.0,
+                "y": 911.0
+            }
+        },
+        {
+            "id": 133,
+            "text": "FnJCr JiREeYdres",
+            "confidence": null,
+            "bbox": {
+                "x1": 351.0,
+                "y1": 900.0,
+                "x2": 622.0,
+                "y2": 924.0,
+                "width": 271.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 486.5,
+                "y": 912.0
+            }
+        },
+        {
+            "id": 134,
+            "text": "7o",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 900.0,
+                "x2": 982.0,
+                "y2": 924.0,
+                "width": 56.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 912.0
+            }
+        },
+        {
+            "id": 135,
+            "text": "0ooicoiza",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 900.0,
+                "x2": 1204.0,
+                "y2": 924.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 912.0
+            }
+        },
+        {
+            "id": 136,
+            "text": "Evle",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 900.0,
+                "x2": 1298.0,
+                "y2": 924.0,
+                "width": 68.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1264.0,
+                "y": 912.0
+            }
+        },
+        {
+            "id": 137,
+            "text": "Noy",
+            "confidence": null,
+            "bbox": {
+                "x1": 247.0,
+                "y1": 925.0,
+                "x2": 291.0,
+                "y2": 945.0,
+                "width": 44.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 269.0,
+                "y": 935.0
+            }
+        },
+        {
+            "id": 138,
+            "text": "Dmt Cnat[vt Oare",
+            "confidence": null,
+            "bbox": {
+                "x1": 352.0,
+                "y1": 924.0,
+                "x2": 636.0,
+                "y2": 948.0,
+                "width": 284.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 494.0,
+                "y": 936.0
+            }
+        },
+        {
+            "id": 139,
+            "text": "7on",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 924.0,
+                "x2": 982.0,
+                "y2": 948.0,
+                "width": 56.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 954.0,
+                "y": 936.0
+            }
+        },
+        {
+            "id": 140,
+            "text": "0rooiodizn",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 924.0,
+                "x2": 1204.0,
+                "y2": 948.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 936.0
+            }
+        },
+        {
+            "id": 141,
+            "text": "Evla",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 924.0,
+                "x2": 1298.0,
+                "y2": 948.0,
+                "width": 68.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1264.0,
+                "y": 936.0
+            }
+        },
+        {
+            "id": 142,
+            "text": "Fo",
+            "confidence": null,
+            "bbox": {
+                "x1": 246.0,
+                "y1": 948.0,
+                "x2": 294.0,
+                "y2": 972.0,
+                "width": 48.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 270.0,
+                "y": 960.0
+            }
+        },
+        {
+            "id": 143,
+            "text": "Bmtopeectanss",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 948.0,
+                "x2": 636.0,
+                "y2": 972.0,
+                "width": 286.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 493.0,
+                "y": 960.0
+            }
+        },
+        {
+            "id": 144,
+            "text": "{",
+            "confidence": null,
+            "bbox": {
+                "x1": 924.0,
+                "y1": 948.0,
+                "x2": 982.0,
+                "y2": 972.0,
+                "width": 58.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 953.0,
+                "y": 960.0
+            }
+        },
+        {
+            "id": 145,
+            "text": "6o oicoiza",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 948.0,
+                "x2": 1204.0,
+                "y2": 972.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 960.0
+            }
+        },
+        {
+            "id": 146,
+            "text": "Rulg",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 948.0,
+                "x2": 1300.0,
+                "y2": 972.0,
+                "width": 70.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 960.0
+            }
+        },
+        {
+            "id": 147,
+            "text": "Folul",
+            "confidence": null,
+            "bbox": {
+                "x1": 1336.0,
+                "y1": 974.0,
+                "x2": 1394.0,
+                "y2": 1000.0,
+                "width": 58.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1365.0,
+                "y": 987.0
+            }
+        },
+        {
+            "id": 148,
+            "text": "Lps 4elom",
+            "confidence": null,
+            "bbox": {
+                "x1": 56.0,
+                "y1": 1002.0,
+                "x2": 180.0,
+                "y2": 1028.0,
+                "width": 124.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 118.0,
+                "y": 1015.0
+            }
+        },
+        {
+            "id": 149,
+            "text": "Ha",
+            "confidence": null,
+            "bbox": {
+                "x1": 246.0,
+                "y1": 1000.0,
+                "x2": 293.0,
+                "y2": 1026.0,
+                "width": 47.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 269.5,
+                "y": 1013.0
+            }
+        },
+        {
+            "id": 150,
+            "text": "Conon KR*7 IRDdRlss",
+            "confidence": null,
+            "bbox": {
+                "x1": 348.0,
+                "y1": 1002.0,
+                "x2": 644.0,
+                "y2": 1026.0,
+                "width": 296.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 496.0,
+                "y": 1014.0
+            }
+        },
+        {
+            "id": 151,
+            "text": "7os",
+            "confidence": null,
+            "bbox": {
+                "x1": 924.0,
+                "y1": 1002.0,
+                "x2": 982.0,
+                "y2": 1026.0,
+                "width": 58.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 953.0,
+                "y": 1014.0
+            }
+        },
+        {
+            "id": 152,
+            "text": "Orooiooiar",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 1002.0,
+                "x2": 1204.0,
+                "y2": 1026.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 1014.0
+            }
+        },
+        {
+            "id": 153,
+            "text": "Eia",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 1002.0,
+                "x2": 1300.0,
+                "y2": 1026.0,
+                "width": 70.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 1014.0
+            }
+        },
+        {
+            "id": 154,
+            "text": "Ho)",
+            "confidence": null,
+            "bbox": {
+                "x1": 248.0,
+                "y1": 1026.0,
+                "x2": 294.0,
+                "y2": 1050.0,
+                "width": 46.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 271.0,
+                "y": 1038.0
+            }
+        },
+        {
+            "id": 155,
+            "text": "c Vialst Qirtdrcss",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 1026.0,
+                "x2": 572.0,
+                "y2": 1052.0,
+                "width": 222.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 461.0,
+                "y": 1039.0
+            }
+        },
+        {
+            "id": 156,
+            "text": "{r",
+            "confidence": null,
+            "bbox": {
+                "x1": 926.0,
+                "y1": 1026.0,
+                "x2": 984.0,
+                "y2": 1050.0,
+                "width": 58.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 955.0,
+                "y": 1038.0
+            }
+        },
+        {
+            "id": 157,
+            "text": "Ob9*0i0122,",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 1026.0,
+                "x2": 1204.0,
+                "y2": 1050.0,
+                "width": 138.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 1038.0
+            }
+        },
+        {
+            "id": 158,
+            "text": "Buis",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 1026.0,
+                "x2": 1300.0,
+                "y2": 1052.0,
+                "width": 70.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 1039.0
+            }
+        },
+        {
+            "id": 159,
+            "text": "Holal",
+            "confidence": null,
+            "bbox": {
+                "x1": 1336.0,
+                "y1": 1052.0,
+                "x2": 1394.0,
+                "y2": 1078.0,
+                "width": 58.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1365.0,
+                "y": 1065.0
+            }
+        },
+        {
+            "id": 160,
+            "text": "LSps #aiceibou",
+            "confidence": null,
+            "bbox": {
+                "x1": 58.0,
+                "y1": 1078.0,
+                "x2": 212.0,
+                "y2": 1104.0,
+                "width": 154.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 135.0,
+                "y": 1091.0
+            }
+        },
+        {
+            "id": 161,
+            "text": "Ju",
+            "confidence": null,
+            "bbox": {
+                "x1": 247.0,
+                "y1": 1081.0,
+                "x2": 293.0,
+                "y2": 1101.0,
+                "width": 46.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 270.0,
+                "y": 1091.0
+            }
+        },
+        {
+            "id": 162,
+            "text": "6mrie Crp #eevi 04r3 *",
+            "confidence": null,
+            "bbox": {
+                "x1": 350.0,
+                "y1": 1078.0,
+                "x2": 636.0,
+                "y2": 1104.0,
+                "width": 286.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 493.0,
+                "y": 1091.0
+            }
+        },
+        {
+            "id": 163,
+            "text": "For",
+            "confidence": null,
+            "bbox": {
+                "x1": 929.0,
+                "y1": 1083.0,
+                "x2": 981.0,
+                "y2": 1101.0,
+                "width": 52.0,
+                "height": 18.0
+            },
+            "center": {
+                "x": 955.0,
+                "y": 1092.0
+            }
+        },
+        {
+            "id": 164,
+            "text": "0.o oicoiaad",
+            "confidence": null,
+            "bbox": {
+                "x1": 1066.0,
+                "y1": 1078.0,
+                "x2": 1204.0,
+                "y2": 1104.0,
+                "width": 138.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1135.0,
+                "y": 1091.0
+            }
+        },
+        {
+            "id": 165,
+            "text": "BVle",
+            "confidence": null,
+            "bbox": {
+                "x1": 1230.0,
+                "y1": 1080.0,
+                "x2": 1300.0,
+                "y2": 1104.0,
+                "width": 70.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 1265.0,
+                "y": 1092.0
+            }
+        },
+        {
+            "id": 166,
+            "text": "C",
+            "confidence": null,
+            "bbox": {
+                "x1": 75.0,
+                "y1": 1109.0,
+                "x2": 115.0,
+                "y2": 1129.0,
+                "width": 40.0,
+                "height": 20.0
+            },
+            "center": {
+                "x": 95.0,
+                "y": 1119.0
+            }
+        },
+        {
+            "id": 167,
+            "text": "Tev",
+            "confidence": null,
+            "bbox": {
+                "x1": 163.0,
+                "y1": 1111.0,
+                "x2": 219.0,
+                "y2": 1127.0,
+                "width": 56.0,
+                "height": 16.0
+            },
+            "center": {
+                "x": 191.0,
+                "y": 1119.0
+            }
+        },
+        {
+            "id": 168,
+            "text": "Prios",
+            "confidence": null,
+            "bbox": {
+                "x1": 1449.0,
+                "y1": 1111.0,
+                "x2": 1529.0,
+                "y2": 1129.0,
+                "width": 80.0,
+                "height": 18.0
+            },
+            "center": {
+                "x": 1489.0,
+                "y": 1120.0
+            }
+        },
+        {
+            "id": 169,
+            "text": "05",
+            "confidence": null,
+            "bbox": {
+                "x1": 161.23,
+                "y1": 211.21,
+                "x2": 207.77,
+                "y2": 241.79,
+                "width": 46.54,
+                "height": 30.57
+            },
+            "center": {
+                "x": 184.5,
+                "y": 226.5
+            }
+        },
+        {
+            "id": 170,
+            "text": "Te",
+            "confidence": null,
+            "bbox": {
+                "x1": 414.16,
+                "y1": 826.17,
+                "x2": 454.84,
+                "y2": 852.83,
+                "width": 40.67,
+                "height": 26.67
+            },
+            "center": {
+                "x": 434.5,
+                "y": 839.5
+            }
+        }
+    ],
+    "lines": [
+        {
+            "line_id": 1,
+            "text": "ORACLE Pick List All Accepted Items",
+            "detection_ids": [
+                1,
+                2,
+                3
+            ],
+            "bbox": {
+                "x1": 42.0,
+                "y1": 43.0,
+                "x2": 1022.0,
+                "y2": 101.0
+            },
+            "detection_count": 3
+        },
+        {
+            "line_id": 2,
+            "text": "Crde: Type: Octvery",
+            "detection_ids": [
+                4
+            ],
+            "bbox": {
+                "x1": 57.0,
+                "y1": 151.0,
+                "x2": 287.0,
+                "y2": 187.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 3,
+            "text": "sheproVeted Iem Id Dexnpuon S 0m31k Drpaiert Gdei ID Rereaejdak qujntity",
+            "detection_ids": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+            ],
+            "bbox": {
+                "x1": 56.0,
+                "y1": 183.0,
+                "x2": 1508.0,
+                "y2": 216.0
+            },
+            "detection_count": 9
+        },
+        {
+            "line_id": 4,
+            "text": "Ups Secomt 05 4 Hoa Demhie Cap SueIVl 0re38 To Oicolcoia Buis",
+            "detection_ids": [
+                14,
+                169,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20
+            ],
+            "bbox": {
+                "x1": 58.0,
+                "y1": 211.21,
+                "x2": 1298.0,
+                "y2": 241.79
+            },
+            "detection_count": 8
+        },
+        {
+            "line_id": 5,
+            "text": "Hos PEASHNI ICP JeRseyORESS 30 059 *0i00122 6via",
+            "detection_ids": [
+                21,
+                22,
+                23,
+                24,
+                25
+            ],
+            "bbox": {
+                "x1": 246.0,
+                "y1": 236.0,
+                "x2": 1300.0,
+                "y2": 262.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 6,
+            "text": "Joul",
+            "detection_ids": [
+                26
+            ],
+            "bbox": {
+                "x1": 1336.0,
+                "y1": 264.0,
+                "x2": 1394.0,
+                "y2": 290.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 7,
+            "text": "Lsps [ 9rni idt [xt { [to3643 Jxo Cbuck 7o 0ioroicoian ue",
+            "detection_ids": [
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34
+            ],
+            "bbox": {
+                "x1": 58.0,
+                "y1": 290.0,
+                "x2": 1300.0,
+                "y2": 316.0
+            },
+            "detection_count": 8
+        },
+        {
+            "line_id": 8,
+            "text": "Toul",
+            "detection_ids": [
+                35
+            ],
+            "bbox": {
+                "x1": 1336.0,
+                "y1": 340.0,
+                "x2": 1394.0,
+                "y2": 366.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 9,
+            "text": "Lsps PJreinor Joa BKMIIE ONSLEVL OALS: 8o 070 oiat E2a",
+            "detection_ids": [
+                36,
+                37,
+                38,
+                39,
+                40,
+                41
+            ],
+            "bbox": {
+                "x1": 58.0,
+                "y1": 366.0,
+                "x2": 1298.0,
+                "y2": 392.0
+            },
+            "detection_count": 6
+        },
+        {
+            "line_id": 10,
+            "text": "1u BmIic C#RLLML 64L}; 2 0 ur ooiz1 2ia",
+            "detection_ids": [
+                42,
+                43,
+                44,
+                45,
+                46
+            ],
+            "bbox": {
+                "x1": 246.0,
+                "y1": 392.0,
+                "x2": 1300.0,
+                "y2": 416.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 11,
+            "text": "Toul",
+            "detection_ids": [
+                47
+            ],
+            "bbox": {
+                "x1": 1336.0,
+                "y1": 418.0,
+                "x2": 1394.0,
+                "y2": 444.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 12,
+            "text": "Lst> Petty Hat Ju PKmIi C#EEVLDUES: D 0720*001zta 32ia",
+            "detection_ids": [
+                48,
+                49,
+                50,
+                51,
+                52,
+                53
+            ],
+            "bbox": {
+                "x1": 56.0,
+                "y1": 444.0,
+                "x2": 1298.0,
+                "y2": 472.0
+            },
+            "detection_count": 6
+        },
+        {
+            "line_id": 13,
+            "text": "Juj: DJMC\" JLaSLYDuLe: Eo 07280'001zt E2ia",
+            "detection_ids": [
+                54,
+                55,
+                56,
+                57,
+                58
+            ],
+            "bbox": {
+                "x1": 249.0,
+                "y1": 470.0,
+                "x2": 1298.0,
+                "y2": 494.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 14,
+            "text": "J: ROlleLLvL # LAIRDRL%; 2m 0*r oo1zts Era",
+            "detection_ids": [
+                59,
+                60,
+                61,
+                62,
+                63
+            ],
+            "bbox": {
+                "x1": 248.0,
+                "y1": 494.0,
+                "x2": 1298.0,
+                "y2": 518.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 15,
+            "text": "Joa RD_l :cgVI S#IAIRDR5%: 3m 03o iooizts Ez1a",
+            "detection_ids": [
+                64,
+                65,
+                66,
+                67,
+                68
+            ],
+            "bbox": {
+                "x1": 246.0,
+                "y1": 518.0,
+                "x2": 1300.0,
+                "y2": 542.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 16,
+            "text": "Tolal",
+            "detection_ids": [
+                69
+            ],
+            "bbox": {
+                "x1": 1336.0,
+                "y1": 544.0,
+                "x2": 1394.0,
+                "y2": 570.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 17,
+            "text": "Crde: Type: Trans{er Pickup",
+            "detection_ids": [
+                70
+            ],
+            "bbox": {
+                "x1": 58.0,
+                "y1": 573.0,
+                "x2": 368.0,
+                "y2": 606.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 18,
+            "text": "ShioroVctteo Kcm ID Dczcnpton Sic Dneikn Dcpaitcct Crdct ID Rercarddak Qujntity",
+            "detection_ids": [
+                71,
+                72,
+                73,
+                74,
+                75,
+                76,
+                77,
+                78,
+                79
+            ],
+            "bbox": {
+                "x1": 56.0,
+                "y1": 603.0,
+                "x2": 1508.0,
+                "y2": 636.0
+            },
+            "detection_count": 9
+        },
+        {
+            "line_id": 19,
+            "text": "1m} Conton ErseyTcredd3css R; 030*10d1311 g",
+            "detection_ids": [
+                80,
+                81,
+                82,
+                83,
+                84
+            ],
+            "bbox": {
+                "x1": 248.0,
+                "y1": 630.0,
+                "x2": 1300.0,
+                "y2": 659.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 20,
+            "text": "Jmr Cotton Ers yTeredoRcSS Kos 0500igoiii es",
+            "detection_ids": [
+                85,
+                86,
+                87,
+                88,
+                89
+            ],
+            "bbox": {
+                "x1": 249.0,
+                "y1": 655.0,
+                "x2": 1298.0,
+                "y2": 683.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 21,
+            "text": "10( Brmhiieoip SleeveoresS Xo 059x'0di2t} ees",
+            "detection_ids": [
+                90,
+                91,
+                92,
+                93,
+                94
+            ],
+            "bbox": {
+                "x1": 249.0,
+                "y1": 680.0,
+                "x2": 1298.0,
+                "y2": 706.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 22,
+            "text": "3e1ot 676 $ TteSir Sxo CEUc 70 050 00i21o 616",
+            "detection_ids": [
+                95,
+                96,
+                97,
+                98,
+                99,
+                100,
+                101
+            ],
+            "bbox": {
+                "x1": 246.0,
+                "y1": 706.0,
+                "x2": 1300.0,
+                "y2": 730.0
+            },
+            "detection_count": 7
+        },
+        {
+            "line_id": 23,
+            "text": "835",
+            "detection_ids": [
+                102
+            ],
+            "bbox": {
+                "x1": 790.0,
+                "y1": 730.0,
+                "x2": 852.0,
+                "y2": 754.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 24,
+            "text": "Jo Bimhie Ce Seeveoress K 0rioi 6416",
+            "detection_ids": [
+                103,
+                104,
+                105,
+                106,
+                107
+            ],
+            "bbox": {
+                "x1": 248.0,
+                "y1": 754.0,
+                "x2": 1300.0,
+                "y2": 778.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 25,
+            "text": "J(us #AYNIIC Jersey ovess 8 0 *oicuia 0158",
+            "detection_ids": [
+                108,
+                109,
+                110,
+                111,
+                112
+            ],
+            "bbox": {
+                "x1": 248.0,
+                "y1": 778.0,
+                "x2": 1298.0,
+                "y2": 802.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 26,
+            "text": "on} Conon Eh*t ieieddres: 3s 09%iooian Bvie",
+            "detection_ids": [
+                113,
+                114,
+                115,
+                116,
+                117
+            ],
+            "bbox": {
+                "x1": 249.0,
+                "y1": 802.0,
+                "x2": 1298.0,
+                "y2": 828.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 27,
+            "text": "3840t 640 $ Te 3 Sxol CElAcr 78 0 ootcoiay B5le",
+            "detection_ids": [
+                118,
+                119,
+                170,
+                120,
+                121,
+                122,
+                123,
+                124,
+                125
+            ],
+            "bbox": {
+                "x1": 247.0,
+                "y1": 826.0,
+                "x2": 1300.0,
+                "y2": 852.83
+            },
+            "detection_count": 9
+        },
+        {
+            "line_id": 28,
+            "text": "0",
+            "detection_ids": [
+                126
+            ],
+            "bbox": {
+                "x1": 793.0,
+                "y1": 855.0,
+                "x2": 849.0,
+                "y2": 873.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 29,
+            "text": "Jm) JE Yinist*aRt Drls; Co 0 {oicoian Ela",
+            "detection_ids": [
+                127,
+                128,
+                129,
+                130,
+                131
+            ],
+            "bbox": {
+                "x1": 249.0,
+                "y1": 876.0,
+                "x2": 1300.0,
+                "y2": 900.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 30,
+            "text": "No; FnJCr JiREeYdres 7o 0ooicoiza Evle",
+            "detection_ids": [
+                132,
+                133,
+                134,
+                135,
+                136
+            ],
+            "bbox": {
+                "x1": 247.0,
+                "y1": 900.0,
+                "x2": 1298.0,
+                "y2": 924.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 31,
+            "text": "Noy Dmt Cnat[vt Oare 7on 0rooiodizn Evla",
+            "detection_ids": [
+                137,
+                138,
+                139,
+                140,
+                141
+            ],
+            "bbox": {
+                "x1": 247.0,
+                "y1": 924.0,
+                "x2": 1298.0,
+                "y2": 948.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 32,
+            "text": "Fo Bmtopeectanss { 6o oicoiza Rulg",
+            "detection_ids": [
+                142,
+                143,
+                144,
+                145,
+                146
+            ],
+            "bbox": {
+                "x1": 246.0,
+                "y1": 948.0,
+                "x2": 1300.0,
+                "y2": 972.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 33,
+            "text": "Folul",
+            "detection_ids": [
+                147
+            ],
+            "bbox": {
+                "x1": 1336.0,
+                "y1": 974.0,
+                "x2": 1394.0,
+                "y2": 1000.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 34,
+            "text": "Lps 4elom Ha Conon KR*7 IRDdRlss 7os Orooiooiar Eia",
+            "detection_ids": [
+                148,
+                149,
+                150,
+                151,
+                152,
+                153
+            ],
+            "bbox": {
+                "x1": 56.0,
+                "y1": 1000.0,
+                "x2": 1300.0,
+                "y2": 1028.0
+            },
+            "detection_count": 6
+        },
+        {
+            "line_id": 35,
+            "text": "Ho) c Vialst Qirtdrcss {r Ob9*0i0122, Buis",
+            "detection_ids": [
+                154,
+                155,
+                156,
+                157,
+                158
+            ],
+            "bbox": {
+                "x1": 248.0,
+                "y1": 1026.0,
+                "x2": 1300.0,
+                "y2": 1052.0
+            },
+            "detection_count": 5
+        },
+        {
+            "line_id": 36,
+            "text": "Holal",
+            "detection_ids": [
+                159
+            ],
+            "bbox": {
+                "x1": 1336.0,
+                "y1": 1052.0,
+                "x2": 1394.0,
+                "y2": 1078.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 37,
+            "text": "LSps #aiceibou Ju 6mrie Crp #eevi 04r3 * For 0.o oicoiaad BVle",
+            "detection_ids": [
+                160,
+                161,
+                162,
+                163,
+                164,
+                165
+            ],
+            "bbox": {
+                "x1": 58.0,
+                "y1": 1078.0,
+                "x2": 1300.0,
+                "y2": 1104.0
+            },
+            "detection_count": 6
+        },
+        {
+            "line_id": 38,
+            "text": "C Tev Prios",
+            "detection_ids": [
+                166,
+                167,
+                168
+            ],
+            "bbox": {
+                "x1": 75.0,
+                "y1": 1109.0,
+                "x2": 1529.0,
+                "y2": 1129.0
+            },
+            "detection_count": 3
+        }
+    ],
+    "blocks": [
+        {
+            "block_id": 1,
+            "text": "ORACLE Pick List All Accepted Items",
+            "line_ids": [
+                1
+            ],
+            "bbox": {
+                "x1": 42.0,
+                "y1": 43.0,
+                "x2": 1022.0,
+                "y2": 101.0
+            },
+            "line_count": 1
+        },
+        {
+            "block_id": 2,
+            "text": "Crde: Type: Octvery\nsheproVeted Iem Id Dexnpuon S 0m31k Drpaiert Gdei ID Rereaejdak qujntity\nUps Secomt 05 4 Hoa Demhie Cap SueIVl 0re38 To Oicolcoia Buis\nHos PEASHNI ICP JeRseyORESS 30 059 *0i00122 6via\nJoul\nLsps [ 9rni idt [xt { [to3643 Jxo Cbuck 7o 0ioroicoian ue\nToul\nLsps PJreinor Joa BKMIIE ONSLEVL OALS: 8o 070 oiat E2a\n1u BmIic C#RLLML 64L}; 2 0 ur ooiz1 2ia\nToul\nLst> Petty Hat Ju PKmIi C#EEVLDUES: D 0720*001zta 32ia\nJuj: DJMC\" JLaSLYDuLe: Eo 07280'001zt E2ia\nJ: ROlleLLvL # LAIRDRL%; 2m 0*r oo1zts Era\nJoa RD_l :cgVI S#IAIRDR5%: 3m 03o iooizts Ez1a\nTolal\nCrde: Type: Trans{er Pickup\nShioroVctteo Kcm ID Dczcnpton Sic Dneikn Dcpaitcct Crdct ID Rercarddak Qujntity\n1m} Conton ErseyTcredd3css R; 030*10d1311 g\nJmr Cotton Ers yTeredoRcSS Kos 0500igoiii es\n10( Brmhiieoip SleeveoresS Xo 059x'0di2t} ees\n3e1ot 676 $ TteSir Sxo CEUc 70 050 00i21o 616\n835\nJo Bimhie Ce Seeveoress K 0rioi 6416\nJ(us #AYNIIC Jersey ovess 8 0 *oicuia 0158\non} Conon Eh*t ieieddres: 3s 09%iooian Bvie\n3840t 640 $ Te 3 Sxol CElAcr 78 0 ootcoiay B5le\n0\nJm) JE Yinist*aRt Drls; Co 0 {oicoian Ela\nNo; FnJCr JiREeYdres 7o 0ooicoiza Evle\nNoy Dmt Cnat[vt Oare 7on 0rooiodizn Evla\nFo Bmtopeectanss { 6o oicoiza Rulg\nFolul\nLps 4elom Ha Conon KR*7 IRDdRlss 7os Orooiooiar Eia\nHo) c Vialst Qirtdrcss {r Ob9*0i0122, Buis\nHolal\nLSps #aiceibou Ju 6mrie Crp #eevi 04r3 * For 0.o oicoiaad BVle\nC Tev Prios",
+            "line_ids": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34,
+                35,
+                36,
+                37,
+                38
+            ],
+            "bbox": {
+                "x1": 56.0,
+                "y1": 151.0,
+                "x2": 1529.0,
+                "y2": 1129.0
+            },
+            "line_count": 37
+        }
+    ],
+    "tables": [
+        {
+            "table_id": 1,
+            "line_ids": [
+                1,
+                3,
+                4,
+                5,
+                7,
+                9,
+                10,
+                12,
+                13,
+                14,
+                15
+            ],
+            "bbox": {
+                "x1": 42.0,
+                "y1": 43.0,
+                "x2": 1508.0,
+                "y2": 542.0
+            },
+            "row_count_estimate": 11,
+            "type": "potential_table"
+        },
+        {
+            "table_id": 2,
+            "line_ids": [
+                18,
+                19,
+                20,
+                21,
+                22,
+                24,
+                25,
+                26,
+                27,
+                29,
+                30,
+                31,
+                32,
+                34,
+                35,
+                37,
+                38
+            ],
+            "bbox": {
+                "x1": 56.0,
+                "y1": 603.0,
+                "x2": 1529.0,
+                "y2": 1129.0
+            },
+            "row_count_estimate": 17,
+            "type": "potential_table"
+        }
+    ]
+}

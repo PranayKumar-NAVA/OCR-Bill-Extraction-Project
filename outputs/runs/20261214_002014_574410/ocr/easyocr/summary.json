@@ -1,0 +1,42 @@
+[
+  {
+    "engine": "easyocr",
+    "image": "Image1.png",
+    "boxes": 67,
+    "lines": 23,
+    "avg_conf": 0.91,
+    "model_load_s": 4.699,
+    "run_s": 86.774,
+    "ram_mb": 591
+  },
+  {
+    "engine": "easyocr",
+    "image": "Image2.png",
+    "boxes": 108,
+    "lines": 36,
+    "avg_conf": 0.901,
+    "model_load_s": 4.699,
+    "run_s": 58.893,
+    "ram_mb": 599
+  },
+  {
+    "engine": "easyocr",
+    "image": "Image3.png",
+    "boxes": 170,
+    "lines": 38,
+    "avg_conf": 0.128,
+    "model_load_s": 4.699,
+    "run_s": 52.07,
+    "ram_mb": 595
+  },
+  {
+    "engine": "easyocr",
+    "image": "Image4.png",
+    "boxes": 87,
+    "lines": 30,
+    "avg_conf": 0.906,
+    "model_load_s": 4.699,
+    "run_s": 115.942,
+    "ram_mb": 601
+  }
+]

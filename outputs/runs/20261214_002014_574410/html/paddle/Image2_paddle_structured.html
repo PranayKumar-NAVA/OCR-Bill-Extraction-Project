@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Image2_paddle</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 20px;
+        background: #e5e5e5;
+        overflow: auto;
+        font-family: Arial, sans-serif;
+    }
+
+    .document {
+        position: relative;
+        width: 1545.0px;
+        height: 2052.0px;
+        background: white;
+        margin: 0 auto;
+        overflow: visible;
+    }
+
+    .text-block {
+        position: absolute;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        font-weight: normal;
+        display: flex;
+        align-items: center;
+        overflow: visible;
+        color: black;
+    }
+
+    .fit-text {
+        display: block;
+        flex: 0 0 auto;
+        width: max-content;
+        white-space: pre;
+        transform-origin: left center;
+    }
+</style>
+</head>
+
+<body>
+    <div class="document">
+        
+            <div class="text-block"
+                 data-detection-id="1"
+                 data-box-width="416.0"
+                 style="
+                    left: 134.0px;
+                    top: 72.0px;
+                    width: 416.0px;
+                    height: 36.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Invoice no: 58097062</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="2"
+                 data-box-width="215.0"
+                 style="
+                    left: 136.0px;
+                    top: 146.0px;
+                    width: 215.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Date of issue:</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="3"
+                 data-box-width="183.0"
+                 style="
+                    left: 822.0px;
+                    top: 145.0px;
+                    width: 183.0px;
+                    height: 31.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">04/05/2013</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="4"
+                 data-box-width="129.0"
+                 style="
+                    left: 133.0px;
+                    top: 453.0px;
+                    width: 129.0px;
+                    height: 36.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Seller:</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="5"
+                 data-box-width="131.0"
+                 style="
+                    left: 844.0px;
+                    top: 451.0px;
+                    width: 131.0px;
+                    height: 38.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Client:</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="6"
+                 data-box-width="215.0"
+                 style="
+                    left: 142.0px;
+                    top: 518.0px;
+                    width: 215.0px;
+                    height: 31.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Wright-Alvarez</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="7"
+                 data-box-width="189.0"
+                 style="
+                    left: 853.0px;
+                    top: 520.0px;
+                    width: 189.0px;
+                    height: 31.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Harper-Flynn</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="8"
+                 data-box-width="435.0"
+                 style="
+                    left: 141.0px;
+                    top: 555.0px;
+                    width: 435.0px;
+                    height: 32.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8309 Bernard Village Apt. 284</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="9"
+                 data-box-width="485.0"
+                 style="
+                    left: 854.0px;
+                    top: 556.0px;
+                    width: 485.0px;
+                    height: 30.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">753 Acevedo Crossroad Suite 727</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="10"
+                 data-box-width="357.0"
+                 style="
+                    left: 144.0px;
+                    top: 594.0px;
+                    width: 357.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Robinsonshire, VT 35375</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="11"
+                 data-box-width="342.0"
+                 style="
+                    left: 854.0px;
+                    top: 594.0px;
+                    width: 342.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">West Marcus, NY 87119</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="12"
+                 data-box-width="291.0"
+                 style="
+                    left: 142.0px;
+                    top: 667.0px;
+                    width: 291.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Tax Id: 922-84-4511</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="13"
+                 data-box-width="295.0"
+                 style="
+                    left: 853.0px;
+                    top: 665.0px;
+                    width: 295.0px;
+                    height: 30.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Tax Id: 964-84-7884</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="14"
+                 data-box-width="505.0"
+                 style="
+                    left: 143.0px;
+                    top: 703.0px;
+                    width: 505.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">IBAN: GB79CMCC33561352409593</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="15"
+                 data-box-width="121.0"
+                 style="
+                    left: 134.0px;
+                    top: 780.0px;
+                    width: 121.0px;
+                    height: 32.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">ITEMS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="16"
+                 data-box-width="54.0"
+                 style="
+                    left: 160.0px;
+                    top: 867.0px;
+                    width: 54.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">No.</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="17"
+                 data-box-width="153.0"
+                 style="
+                    left: 241.0px;
+                    top: 867.0px;
+                    width: 153.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Description</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="18"
+                 data-box-width="57.0"
+                 style="
+                    left: 691.0px;
+                    top: 864.0px;
+                    width: 57.0px;
+                    height: 34.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Qty</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="19"
+                 data-box-width="49.0"
+                 style="
+                    left: 794.0px;
+                    top: 866.0px;
+                    width: 49.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">UM</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="20"
+                 data-box-width="124.0"
+                 style="
+                    left: 922.0px;
+                    top: 867.0px;
+                    width: 124.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Net price</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="21"
+                 data-box-width="135.0"
+                 style="
+                    left: 1084.0px;
+                    top: 866.0px;
+                    width: 135.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Net worth</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="22"
+                 data-box-width="110.0"
+                 style="
+                    left: 1258.0px;
+                    top: 866.0px;
+                    width: 110.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">VAT [%]</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="23"
+                 data-box-width="81.0"
+                 style="
+                    left: 1462.0px;
+                    top: 866.0px;
+                    width: 81.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Gross</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="24"
+                 data-box-width="82.0"
+                 style="
+                    left: 1459.0px;
+                    top: 893.0px;
+                    width: 82.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">worth</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="25"
+                 data-box-width="29.0"
+                 style="
+                    left: 170.0px;
+                    top: 955.0px;
+                    width: 29.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1.</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="26"
+                 data-box-width="364.0"
+                 style="
+                    left: 243.0px;
+                    top: 955.0px;
+                    width: 364.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">YILONG 4&#x27;x6&#x27; Yellow Handmade</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="27"
+                 data-box-width="59.0"
+                 style="
+                    left: 687.0px;
+                    top: 954.0px;
+                    width: 59.0px;
+                    height: 30.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="28"
+                 data-box-width="65.0"
+                 style="
+                    left: 786.0px;
+                    top: 954.0px;
+                    width: 65.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">each</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="29"
+                 data-box-width="105.0"
+                 style="
+                    left: 938.0px;
+                    top: 956.0px;
+                    width: 105.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">3 600,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="30"
+                 data-box-width="106.0"
+                 style="
+                    left: 1111.0px;
+                    top: 956.0px;
+                    width: 106.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">3 600,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="31"
+                 data-box-width="60.0"
+                 style="
+                    left: 1309.0px;
+                    top: 954.0px;
+                    width: 60.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">10%</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="32"
+                 data-box-width="105.0"
+                 style="
+                    left: 1434.0px;
+                    top: 956.0px;
+                    width: 105.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">3 960,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="33"
+                 data-box-width="301.0"
+                 style="
+                    left: 244.0px;
+                    top: 985.0px;
+                    width: 301.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Carpet Dining Room Hand</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="34"
+                 data-box-width="269.0"
+                 style="
+                    left: 245.0px;
+                    top: 1014.0px;
+                    width: 269.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Knotted Silk Rugs 083B</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="35"
+                 data-box-width="29.0"
+                 style="
+                    left: 170.0px;
+                    top: 1073.0px;
+                    width: 29.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">2.</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="36"
+                 data-box-width="343.0"
+                 style="
+                    left: 244.0px;
+                    top: 1075.0px;
+                    width: 343.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Cartoon Rabbit Printed Round</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="37"
+                 data-box-width="60.0"
+                 style="
+                    left: 687.0px;
+                    top: 1072.0px;
+                    width: 60.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">3,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="38"
+                 data-box-width="65.0"
+                 style="
+                    left: 786.0px;
+                    top: 1072.0px;
+                    width: 65.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">each</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="39"
+                 data-box-width="88.0"
+                 style="
+                    left: 957.0px;
+                    top: 1071.0px;
+                    width: 88.0px;
+                    height: 31.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">177,08</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="40"
+                 data-box-width="88.0"
+                 style="
+                    left: 1130.0px;
+                    top: 1071.0px;
+                    width: 88.0px;
+                    height: 31.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">531,24</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="41"
+                 data-box-width="61.0"
+                 style="
+                    left: 1309.0px;
+                    top: 1072.0px;
+                    width: 61.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">10%</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="42"
+                 data-box-width="86.0"
+                 style="
+                    left: 1455.0px;
+                    top: 1072.0px;
+                    width: 86.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">584,36</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="43"
+                 data-box-width="350.0"
+                 style="
+                    left: 243.0px;
+                    top: 1102.0px;
+                    width: 350.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Carpet Area Rug Children Play</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="44"
+                 data-box-width="223.0"
+                 style="
+                    left: 241.0px;
+                    top: 1130.0px;
+                    width: 223.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Tent Floor Mat Rug</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="45"
+                 data-box-width="28.0"
+                 style="
+                    left: 170.0px;
+                    top: 1191.0px;
+                    width: 28.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">3.</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="46"
+                 data-box-width="358.0"
+                 style="
+                    left: 245.0px;
+                    top: 1193.0px;
+                    width: 358.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Beige Color Hand Knotted 2&#x27;x4&#x27;</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="47"
+                 data-box-width="60.0"
+                 style="
+                    left: 686.0px;
+                    top: 1189.0px;
+                    width: 60.0px;
+                    height: 30.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">4,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="48"
+                 data-box-width="65.0"
+                 style="
+                    left: 786.0px;
+                    top: 1190.0px;
+                    width: 65.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">each</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="49"
+                 data-box-width="85.0"
+                 style="
+                    left: 959.0px;
+                    top: 1191.0px;
+                    width: 85.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">170,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="50"
+                 data-box-width="86.0"
+                 style="
+                    left: 1132.0px;
+                    top: 1190.0px;
+                    width: 86.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">680,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="51"
+                 data-box-width="60.0"
+                 style="
+                    left: 1309.0px;
+                    top: 1190.0px;
+                    width: 60.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">10%</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="52"
+                 data-box-width="85.0"
+                 style="
+                    left: 1456.0px;
+                    top: 1190.0px;
+                    width: 85.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">748,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="53"
+                 data-box-width="284.0"
+                 style="
+                    left: 244.0px;
+                    top: 1222.0px;
+                    width: 284.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Afghan Kilim Rug Carpet</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="54"
+                 data-box-width="283.0"
+                 style="
+                    left: 243.0px;
+                    top: 1250.0px;
+                    width: 283.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Traditional Ghazni Floral</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="55"
+                 data-box-width="29.0"
+                 style="
+                    left: 170.0px;
+                    top: 1309.0px;
+                    width: 29.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">4.</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="56"
+                 data-box-width="369.0"
+                 style="
+                    left: 242.0px;
+                    top: 1308.0px;
+                    width: 369.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Chef Pattern Kitchen Floor Rugs</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="57"
+                 data-box-width="60.0"
+                 style="
+                    left: 686.0px;
+                    top: 1308.0px;
+                    width: 60.0px;
+                    height: 30.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">2,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="58"
+                 data-box-width="65.0"
+                 style="
+                    left: 786.0px;
+                    top: 1308.0px;
+                    width: 65.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">each</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="59"
+                 data-box-width="73.0"
+                 style="
+                    left: 973.0px;
+                    top: 1308.0px;
+                    width: 73.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">15,96</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="60"
+                 data-box-width="73.0"
+                 style="
+                    left: 1145.0px;
+                    top: 1307.0px;
+                    width: 73.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">31,92</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="61"
+                 data-box-width="60.0"
+                 style="
+                    left: 1309.0px;
+                    top: 1308.0px;
+                    width: 60.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">10%</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="62"
+                 data-box-width="72.0"
+                 style="
+                    left: 1468.0px;
+                    top: 1307.0px;
+                    width: 72.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">35,11</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="63"
+                 data-box-width="369.0"
+                 style="
+                    left: 245.0px;
+                    top: 1340.0px;
+                    width: 369.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Carpet Blanket Area Mats Home</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="64"
+                 data-box-width="195.0"
+                 style="
+                    left: 244.0px;
+                    top: 1366.0px;
+                    width: 195.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Supply 40x60cm</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="65"
+                 data-box-width="29.0"
+                 style="
+                    left: 169.0px;
+                    top: 1426.0px;
+                    width: 29.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">5.</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="66"
+                 data-box-width="331.0"
+                 style="
+                    left: 244.0px;
+                    top: 1428.0px;
+                    width: 331.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">YILONG 6&#x27;x9&#x27; Handmade Silk</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="67"
+                 data-box-width="60.0"
+                 style="
+                    left: 686.0px;
+                    top: 1425.0px;
+                    width: 60.0px;
+                    height: 30.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">2,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="68"
+                 data-box-width="63.0"
+                 style="
+                    left: 787.0px;
+                    top: 1427.0px;
+                    width: 63.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">each</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="69"
+                 data-box-width="121.0"
+                 style="
+                    left: 923.0px;
+                    top: 1426.0px;
+                    width: 121.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">12 000,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="70"
+                 data-box-width="119.0"
+                 style="
+                    left: 1097.0px;
+                    top: 1427.0px;
+                    width: 119.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">24 000,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="71"
+                 data-box-width="60.0"
+                 style="
+                    left: 1309.0px;
+                    top: 1425.0px;
+                    width: 60.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">10%</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="72"
+                 data-box-width="120.0"
+                 style="
+                    left: 1420.0px;
+                    top: 1426.0px;
+                    width: 120.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">26 400,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="73"
+                 data-box-width="312.0"
+                 style="
+                    left: 244.0px;
+                    top: 1458.0px;
+                    width: 312.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Area Rug Chinese Art Deco</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="74"
+                 data-box-width="248.0"
+                 style="
+                    left: 243.0px;
+                    top: 1484.0px;
+                    width: 248.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Classic Indoor Carpet</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="75"
+                 data-box-width="29.0"
+                 style="
+                    left: 170.0px;
+                    top: 1544.0px;
+                    width: 29.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">6.</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="76"
+                 data-box-width="335.0"
+                 style="
+                    left: 244.0px;
+                    top: 1546.0px;
+                    width: 335.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Home Christmas Santa Claus</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="77"
+                 data-box-width="60.0"
+                 style="
+                    left: 685.0px;
+                    top: 1543.0px;
+                    width: 60.0px;
+                    height: 30.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">2,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="78"
+                 data-box-width="65.0"
+                 style="
+                    left: 786.0px;
+                    top: 1544.0px;
+                    width: 65.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">each</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="79"
+                 data-box-width="73.0"
+                 style="
+                    left: 972.0px;
+                    top: 1544.0px;
+                    width: 73.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">13,09</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="80"
+                 data-box-width="71.0"
+                 style="
+                    left: 1147.0px;
+                    top: 1545.0px;
+                    width: 71.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">26,18</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="81"
+                 data-box-width="60.0"
+                 style="
+                    left: 1309.0px;
+                    top: 1543.0px;
+                    width: 60.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">10%</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="82"
+                 data-box-width="71.0"
+                 style="
+                    left: 1469.0px;
+                    top: 1545.0px;
+                    width: 71.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">28,80</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="83"
+                 data-box-width="358.0"
+                 style="
+                    left: 244.0px;
+                    top: 1575.0px;
+                    width: 358.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Anti-slip Room Floor Mat Decor</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="84"
+                 data-box-width="277.0"
+                 style="
+                    left: 245.0px;
+                    top: 1604.0px;
+                    width: 277.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Carpet Rug Xmas Decor</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="85"
+                 data-box-width="28.0"
+                 style="
+                    left: 170.0px;
+                    top: 1662.0px;
+                    width: 28.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">7.</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="86"
+                 data-box-width="351.0"
+                 style="
+                    left: 244.0px;
+                    top: 1665.0px;
+                    width: 351.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">New Design Rectangular Hand</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="87"
+                 data-box-width="62.0"
+                 style="
+                    left: 685.0px;
+                    top: 1659.0px;
+                    width: 62.0px;
+                    height: 33.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">2,00</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="88"
+                 data-box-width="65.0"
+                 style="
+                    left: 786.0px;
+                    top: 1662.0px;
+                    width: 65.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">each</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="89"
+                 data-box-width="73.0"
+                 style="
+                    left: 972.0px;
+                    top: 1662.0px;
+                    width: 73.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">29,99</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="90"
+                 data-box-width="71.0"
+                 style="
+                    left: 1146.0px;
+                    top: 1663.0px;
+                    width: 71.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">59,98</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="91"
+                 data-box-width="60.0"
+                 style="
+                    left: 1309.0px;
+                    top: 1661.0px;
+                    width: 60.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">10%</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="92"
+                 data-box-width="71.0"
+                 style="
+                    left: 1470.0px;
+                    top: 1662.0px;
+                    width: 71.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">65,98</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="93"
+                 data-box-width="329.0"
+                 style="
+                    left: 244.0px;
+                    top: 1693.0px;
+                    width: 329.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Woven Chindi Rag Rug Floor</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="94"
+                 data-box-width="331.0"
+                 style="
+                    left: 245.0px;
+                    top: 1721.0px;
+                    width: 331.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Handmade Carpet Aztec Mat</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="95"
+                 data-box-width="202.0"
+                 style="
+                    left: 135.0px;
+                    top: 1815.0px;
+                    width: 202.0px;
+                    height: 31.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">SUMMARY</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="96"
+                 data-box-width="111.0"
+                 style="
+                    left: 654.0px;
+                    top: 1900.0px;
+                    width: 111.0px;
+                    height: 31.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">VAT [%]</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="97"
+                 data-box-width="134.0"
+                 style="
+                    left: 950.0px;
+                    top: 1901.0px;
+                    width: 134.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Net worth</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="98"
+                 data-box-width="62.0"
+                 style="
+                    left: 1215.0px;
+                    top: 1900.0px;
+                    width: 62.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">VAT</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="99"
+                 data-box-width="161.0"
+                 style="
+                    left: 1384.0px;
+                    top: 1901.0px;
+                    width: 161.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Gross worth</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="100"
+                 data-box-width="60.0"
+                 style="
+                    left: 680.0px;
+                    top: 1961.0px;
+                    width: 60.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">10%</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="101"
+                 data-box-width="119.0"
+                 style="
+                    left: 964.0px;
+                    top: 1963.0px;
+                    width: 119.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">28 929,32</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="102"
+                 data-box-width="108.0"
+                 style="
+                    left: 1166.0px;
+                    top: 1962.0px;
+                    width: 108.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">2 892,93</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="103"
+                 data-box-width="118.0"
+                 style="
+                    left: 1425.0px;
+                    top: 1963.0px;
+                    width: 118.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">31 822,25</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="104"
+                 data-box-width="73.0"
+                 style="
+                    left: 511.0px;
+                    top: 2023.0px;
+                    width: 73.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Total</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="105"
+                 data-box-width="156.0"
+                 style="
+                    left: 928.0px;
+                    top: 2023.0px;
+                    width: 156.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">$ 28 929,32</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="106"
+                 data-box-width="142.0"
+                 style="
+                    left: 1132.0px;
+                    top: 2021.0px;
+                    width: 142.0px;
+                    height: 31.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">$ 2 892,93</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="107"
+                 data-box-width="156.0"
+                 style="
+                    left: 1388.0px;
+                    top: 2023.0px;
+                    width: 156.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">$ 31 822,25</span></div>
+            
+    </div>
+    <script>
+        document.querySelectorAll(".text-block").forEach((block) => {
+            const text = block.querySelector(".fit-text");
+            const availableWidth = Number(block.dataset.boxWidth);
+            const textWidth = text.getBoundingClientRect().width;
+            if (textWidth > availableWidth && textWidth > 0) {
+                text.style.transform = `scaleX(${availableWidth / textWidth})`;
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1657 @@
+{
+    "source": {
+        "layout_file": "Image1.json",
+        "ocr_json_file": "Image1.json",
+        "ocr_model": "easyocr"
+    },
+    "metadata": {
+        "model": "easyocr",
+        "total_detections": 67,
+        "total_lines": 23,
+        "total_blocks": 3,
+        "total_potential_tables": 4,
+        "average_confidence": null,
+        "confidence_available": false
+    },
+    "detections": [
+        {
+            "id": 1,
+            "text": "Invoice no: 58805260",
+            "confidence": null,
+            "bbox": {
+                "x1": 132.0,
+                "y1": 71.0,
+                "x2": 555.0,
+                "y2": 113.0,
+                "width": 423.0,
+                "height": 42.0
+            },
+            "center": {
+                "x": 343.5,
+                "y": 92.0
+            }
+        },
+        {
+            "id": 2,
+            "text": "Date of issue:",
+            "confidence": null,
+            "bbox": {
+                "x1": 135.0,
+                "y1": 143.0,
+                "x2": 357.0,
+                "y2": 181.0,
+                "width": 222.0,
+                "height": 38.0
+            },
+            "center": {
+                "x": 246.0,
+                "y": 162.0
+            }
+        },
+        {
+            "id": 3,
+            "text": "03/07/2019",
+            "confidence": null,
+            "bbox": {
+                "x1": 821.0,
+                "y1": 143.0,
+                "x2": 1009.0,
+                "y2": 181.0,
+                "width": 188.0,
+                "height": 38.0
+            },
+            "center": {
+                "x": 915.0,
+                "y": 162.0
+            }
+        },
+        {
+            "id": 4,
+            "text": "Seller:",
+            "confidence": null,
+            "bbox": {
+                "x1": 134.0,
+                "y1": 452.0,
+                "x2": 265.0,
+                "y2": 494.0,
+                "width": 131.0,
+                "height": 42.0
+            },
+            "center": {
+                "x": 199.5,
+                "y": 473.0
+            }
+        },
+        {
+            "id": 5,
+            "text": "Client:",
+            "confidence": null,
+            "bbox": {
+                "x1": 843.0,
+                "y1": 451.0,
+                "x2": 977.0,
+                "y2": 491.0,
+                "width": 134.0,
+                "height": 40.0
+            },
+            "center": {
+                "x": 910.0,
+                "y": 471.0
+            }
+        },
+        {
+            "id": 6,
+            "text": "Murray-Parsons",
+            "confidence": null,
+            "bbox": {
+                "x1": 142.0,
+                "y1": 518.0,
+                "x2": 372.0,
+                "y2": 556.0,
+                "width": 230.0,
+                "height": 38.0
+            },
+            "center": {
+                "x": 257.0,
+                "y": 537.0
+            }
+        },
+        {
+            "id": 7,
+            "text": "James, Johnson and Martin",
+            "confidence": null,
+            "bbox": {
+                "x1": 849.0,
+                "y1": 519.0,
+                "x2": 1239.0,
+                "y2": 557.0,
+                "width": 390.0,
+                "height": 38.0
+            },
+            "center": {
+                "x": 1044.0,
+                "y": 538.0
+            }
+        },
+        {
+            "id": 8,
+            "text": "98850 Fisher Pines Apt: 122",
+            "confidence": null,
+            "bbox": {
+                "x1": 141.0,
+                "y1": 554.0,
+                "x2": 549.0,
+                "y2": 593.0,
+                "width": 408.0,
+                "height": 39.0
+            },
+            "center": {
+                "x": 345.0,
+                "y": 573.5
+            }
+        },
+        {
+            "id": 9,
+            "text": "57002 James Glens",
+            "confidence": null,
+            "bbox": {
+                "x1": 853.0,
+                "y1": 554.0,
+                "x2": 1137.0,
+                "y2": 593.0,
+                "width": 284.0,
+                "height": 39.0
+            },
+            "center": {
+                "x": 995.0,
+                "y": 573.5
+            }
+        },
+        {
+            "id": 10,
+            "text": "New Jeffreyland, WI 22568",
+            "confidence": null,
+            "bbox": {
+                "x1": 143.0,
+                "y1": 590.0,
+                "x2": 529.0,
+                "y2": 632.0,
+                "width": 386.0,
+                "height": 42.0
+            },
+            "center": {
+                "x": 336.0,
+                "y": 611.0
+            }
+        },
+        {
+            "id": 11,
+            "text": "Elizabethfort, NV 49326",
+            "confidence": null,
+            "bbox": {
+                "x1": 853.0,
+                "y1": 591.0,
+                "x2": 1201.0,
+                "y2": 627.0,
+                "width": 348.0,
+                "height": 36.0
+            },
+            "center": {
+                "x": 1027.0,
+                "y": 609.0
+            }
+        },
+        {
+            "id": 12,
+            "text": "Tax Id: 932-94-1632",
+            "confidence": null,
+            "bbox": {
+                "x1": 144.0,
+                "y1": 666.0,
+                "x2": 438.0,
+                "y2": 698.0,
+                "width": 294.0,
+                "height": 32.0
+            },
+            "center": {
+                "x": 291.0,
+                "y": 682.0
+            }
+        },
+        {
+            "id": 13,
+            "text": "Tax Id: 967-90-8360",
+            "confidence": null,
+            "bbox": {
+                "x1": 854.0,
+                "y1": 666.0,
+                "x2": 1150.0,
+                "y2": 698.0,
+                "width": 296.0,
+                "height": 32.0
+            },
+            "center": {
+                "x": 1002.0,
+                "y": 682.0
+            }
+        },
+        {
+            "id": 14,
+            "text": "IBAN: GB8SETV11072777524235",
+            "confidence": null,
+            "bbox": {
+                "x1": 142.0,
+                "y1": 702.0,
+                "x2": 642.0,
+                "y2": 734.0,
+                "width": 500.0,
+                "height": 32.0
+            },
+            "center": {
+                "x": 392.0,
+                "y": 718.0
+            }
+        },
+        {
+            "id": 15,
+            "text": "ITEMS",
+            "confidence": null,
+            "bbox": {
+                "x1": 135.0,
+                "y1": 779.0,
+                "x2": 259.0,
+                "y2": 817.0,
+                "width": 124.0,
+                "height": 38.0
+            },
+            "center": {
+                "x": 197.0,
+                "y": 798.0
+            }
+        },
+        {
+            "id": 16,
+            "text": "No_",
+            "confidence": null,
+            "bbox": {
+                "x1": 162.0,
+                "y1": 868.0,
+                "x2": 202.0,
+                "y2": 894.0,
+                "width": 40.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 182.0,
+                "y": 881.0
+            }
+        },
+        {
+            "id": 17,
+            "text": "Description",
+            "confidence": null,
+            "bbox": {
+                "x1": 244.0,
+                "y1": 868.0,
+                "x2": 396.0,
+                "y2": 896.0,
+                "width": 152.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 320.0,
+                "y": 882.0
+            }
+        },
+        {
+            "id": 18,
+            "text": "UM",
+            "confidence": null,
+            "bbox": {
+                "x1": 798.0,
+                "y1": 868.0,
+                "x2": 842.0,
+                "y2": 892.0,
+                "width": 44.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 820.0,
+                "y": 880.0
+            }
+        },
+        {
+            "id": 19,
+            "text": "Net price",
+            "confidence": null,
+            "bbox": {
+                "x1": 924.0,
+                "y1": 866.0,
+                "x2": 1044.0,
+                "y2": 896.0,
+                "width": 120.0,
+                "height": 30.0
+            },
+            "center": {
+                "x": 984.0,
+                "y": 881.0
+            }
+        },
+        {
+            "id": 20,
+            "text": "Net worth",
+            "confidence": null,
+            "bbox": {
+                "x1": 1086.0,
+                "y1": 866.0,
+                "x2": 1218.0,
+                "y2": 895.0,
+                "width": 132.0,
+                "height": 29.0
+            },
+            "center": {
+                "x": 1152.0,
+                "y": 880.5
+            }
+        },
+        {
+            "id": 21,
+            "text": "VAT [%]",
+            "confidence": null,
+            "bbox": {
+                "x1": 1262.0,
+                "y1": 866.0,
+                "x2": 1368.0,
+                "y2": 896.0,
+                "width": 106.0,
+                "height": 30.0
+            },
+            "center": {
+                "x": 1315.0,
+                "y": 881.0
+            }
+        },
+        {
+            "id": 22,
+            "text": "Gross",
+            "confidence": null,
+            "bbox": {
+                "x1": 1463.0,
+                "y1": 867.0,
+                "x2": 1542.0,
+                "y2": 895.0,
+                "width": 79.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1502.5,
+                "y": 881.0
+            }
+        },
+        {
+            "id": 23,
+            "text": "worth",
+            "confidence": null,
+            "bbox": {
+                "x1": 1462.0,
+                "y1": 896.0,
+                "x2": 1540.0,
+                "y2": 922.0,
+                "width": 78.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1501.0,
+                "y": 909.0
+            }
+        },
+        {
+            "id": 24,
+            "text": "10-Core Gaming Computer",
+            "confidence": null,
+            "bbox": {
+                "x1": 243.0,
+                "y1": 951.0,
+                "x2": 559.0,
+                "y2": 989.0,
+                "width": 316.0,
+                "height": 38.0
+            },
+            "center": {
+                "x": 401.0,
+                "y": 970.0
+            }
+        },
+        {
+            "id": 25,
+            "text": "1,00",
+            "confidence": null,
+            "bbox": {
+                "x1": 690.0,
+                "y1": 956.0,
+                "x2": 748.0,
+                "y2": 984.0,
+                "width": 58.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 719.0,
+                "y": 970.0
+            }
+        },
+        {
+            "id": 26,
+            "text": "each",
+            "confidence": null,
+            "bbox": {
+                "x1": 790.0,
+                "y1": 956.0,
+                "x2": 850.0,
+                "y2": 982.0,
+                "width": 60.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 820.0,
+                "y": 969.0
+            }
+        },
+        {
+            "id": 27,
+            "text": "618,49",
+            "confidence": null,
+            "bbox": {
+                "x1": 960.0,
+                "y1": 956.0,
+                "x2": 1044.0,
+                "y2": 984.0,
+                "width": 84.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1002.0,
+                "y": 970.0
+            }
+        },
+        {
+            "id": 28,
+            "text": "618,49",
+            "confidence": null,
+            "bbox": {
+                "x1": 1132.0,
+                "y1": 956.0,
+                "x2": 1220.0,
+                "y2": 984.0,
+                "width": 88.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1176.0,
+                "y": 970.0
+            }
+        },
+        {
+            "id": 29,
+            "text": "10%",
+            "confidence": null,
+            "bbox": {
+                "x1": 1312.0,
+                "y1": 956.0,
+                "x2": 1368.0,
+                "y2": 982.0,
+                "width": 56.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1340.0,
+                "y": 969.0
+            }
+        },
+        {
+            "id": 30,
+            "text": "680,34",
+            "confidence": null,
+            "bbox": {
+                "x1": 1456.0,
+                "y1": 956.0,
+                "x2": 1540.0,
+                "y2": 984.0,
+                "width": 84.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1498.0,
+                "y": 970.0
+            }
+        },
+        {
+            "id": 31,
+            "text": "Desktop PC Tower 3TB Quad",
+            "confidence": null,
+            "bbox": {
+                "x1": 244.0,
+                "y1": 983.0,
+                "x2": 576.0,
+                "y2": 1012.0,
+                "width": 332.0,
+                "height": 29.0
+            },
+            "center": {
+                "x": 410.0,
+                "y": 997.5
+            }
+        },
+        {
+            "id": 32,
+            "text": "16GB DDR4 AMD Graphics WIFI",
+            "confidence": null,
+            "bbox": {
+                "x1": 244.0,
+                "y1": 1012.0,
+                "x2": 608.0,
+                "y2": 1042.0,
+                "width": 364.0,
+                "height": 30.0
+            },
+            "center": {
+                "x": 426.0,
+                "y": 1027.0
+            }
+        },
+        {
+            "id": 33,
+            "text": "PC",
+            "confidence": null,
+            "bbox": {
+                "x1": 244.0,
+                "y1": 1042.0,
+                "x2": 280.0,
+                "y2": 1070.0,
+                "width": 36.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 262.0,
+                "y": 1056.0
+            }
+        },
+        {
+            "id": 34,
+            "text": "2",
+            "confidence": null,
+            "bbox": {
+                "x1": 173.0,
+                "y1": 1103.0,
+                "x2": 191.0,
+                "y2": 1127.0,
+                "width": 18.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 182.0,
+                "y": 1115.0
+            }
+        },
+        {
+            "id": 35,
+            "text": "Ryzen Gaming Computer",
+            "confidence": null,
+            "bbox": {
+                "x1": 244.0,
+                "y1": 1101.0,
+                "x2": 536.0,
+                "y2": 1133.0,
+                "width": 292.0,
+                "height": 32.0
+            },
+            "center": {
+                "x": 390.0,
+                "y": 1117.0
+            }
+        },
+        {
+            "id": 36,
+            "text": "5,00",
+            "confidence": null,
+            "bbox": {
+                "x1": 690.0,
+                "y1": 1102.0,
+                "x2": 748.0,
+                "y2": 1130.0,
+                "width": 58.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 719.0,
+                "y": 1116.0
+            }
+        },
+        {
+            "id": 37,
+            "text": "each",
+            "confidence": null,
+            "bbox": {
+                "x1": 788.0,
+                "y1": 1102.0,
+                "x2": 850.0,
+                "y2": 1131.0,
+                "width": 62.0,
+                "height": 29.0
+            },
+            "center": {
+                "x": 819.0,
+                "y": 1116.5
+            }
+        },
+        {
+            "id": 38,
+            "text": "752,00",
+            "confidence": null,
+            "bbox": {
+                "x1": 960.0,
+                "y1": 1102.0,
+                "x2": 1044.0,
+                "y2": 1130.0,
+                "width": 84.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1002.0,
+                "y": 1116.0
+            }
+        },
+        {
+            "id": 39,
+            "text": "3 760,00",
+            "confidence": null,
+            "bbox": {
+                "x1": 1112.0,
+                "y1": 1100.0,
+                "x2": 1220.0,
+                "y2": 1130.0,
+                "width": 108.0,
+                "height": 30.0
+            },
+            "center": {
+                "x": 1166.0,
+                "y": 1115.0
+            }
+        },
+        {
+            "id": 40,
+            "text": "10%",
+            "confidence": null,
+            "bbox": {
+                "x1": 1312.0,
+                "y1": 1102.0,
+                "x2": 1368.0,
+                "y2": 1128.0,
+                "width": 56.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1340.0,
+                "y": 1115.0
+            }
+        },
+        {
+            "id": 41,
+            "text": "136,00",
+            "confidence": null,
+            "bbox": {
+                "x1": 1456.0,
+                "y1": 1102.0,
+                "x2": 1540.0,
+                "y2": 1130.0,
+                "width": 84.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1498.0,
+                "y": 1116.0
+            }
+        },
+        {
+            "id": 42,
+            "text": "3",
+            "confidence": null,
+            "bbox": {
+                "x1": 173.0,
+                "y1": 1165.0,
+                "x2": 191.0,
+                "y2": 1189.0,
+                "width": 18.0,
+                "height": 24.0
+            },
+            "center": {
+                "x": 182.0,
+                "y": 1177.0
+            }
+        },
+        {
+            "id": 43,
+            "text": "Custom Gaming Desktop PC",
+            "confidence": null,
+            "bbox": {
+                "x1": 243.0,
+                "y1": 1161.0,
+                "x2": 573.0,
+                "y2": 1197.0,
+                "width": 330.0,
+                "height": 36.0
+            },
+            "center": {
+                "x": 408.0,
+                "y": 1179.0
+            }
+        },
+        {
+            "id": 44,
+            "text": "3,00",
+            "confidence": null,
+            "bbox": {
+                "x1": 690.0,
+                "y1": 1164.0,
+                "x2": 748.0,
+                "y2": 1192.0,
+                "width": 58.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 719.0,
+                "y": 1178.0
+            }
+        },
+        {
+            "id": 45,
+            "text": "each",
+            "confidence": null,
+            "bbox": {
+                "x1": 790.0,
+                "y1": 1164.0,
+                "x2": 850.0,
+                "y2": 1190.0,
+                "width": 60.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 820.0,
+                "y": 1177.0
+            }
+        },
+        {
+            "id": 46,
+            "text": "359,99",
+            "confidence": null,
+            "bbox": {
+                "x1": 960.0,
+                "y1": 1164.0,
+                "x2": 1046.0,
+                "y2": 1192.0,
+                "width": 86.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1003.0,
+                "y": 1178.0
+            }
+        },
+        {
+            "id": 47,
+            "text": "1 079,97",
+            "confidence": null,
+            "bbox": {
+                "x1": 1114.0,
+                "y1": 1164.0,
+                "x2": 1218.0,
+                "y2": 1192.0,
+                "width": 104.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1166.0,
+                "y": 1178.0
+            }
+        },
+        {
+            "id": 48,
+            "text": "10%",
+            "confidence": null,
+            "bbox": {
+                "x1": 1312.0,
+                "y1": 1164.0,
+                "x2": 1368.0,
+                "y2": 1190.0,
+                "width": 56.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1340.0,
+                "y": 1177.0
+            }
+        },
+        {
+            "id": 49,
+            "text": "1 187,97",
+            "confidence": null,
+            "bbox": {
+                "x1": 1436.0,
+                "y1": 1164.0,
+                "x2": 1540.0,
+                "y2": 1190.0,
+                "width": 104.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1488.0,
+                "y": 1177.0
+            }
+        },
+        {
+            "id": 50,
+            "text": "Computer",
+            "confidence": null,
+            "bbox": {
+                "x1": 243.0,
+                "y1": 1191.0,
+                "x2": 364.0,
+                "y2": 1223.0,
+                "width": 121.0,
+                "height": 32.0
+            },
+            "center": {
+                "x": 303.5,
+                "y": 1207.0
+            }
+        },
+        {
+            "id": 51,
+            "text": "Core i5 4690, RX",
+            "confidence": null,
+            "bbox": {
+                "x1": 380.0,
+                "y1": 1192.0,
+                "x2": 578.0,
+                "y2": 1220.0,
+                "width": 198.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 479.0,
+                "y": 1206.0
+            }
+        },
+        {
+            "id": 52,
+            "text": "470,",
+            "confidence": null,
+            "bbox": {
+                "x1": 244.0,
+                "y1": 1220.0,
+                "x2": 294.0,
+                "y2": 1246.0,
+                "width": 50.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 269.0,
+                "y": 1233.0
+            }
+        },
+        {
+            "id": 53,
+            "text": "8GB RAM",
+            "confidence": null,
+            "bbox": {
+                "x1": 302.0,
+                "y1": 1220.0,
+                "x2": 412.0,
+                "y2": 1246.0,
+                "width": 110.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 357.0,
+                "y": 1233.0
+            }
+        },
+        {
+            "id": 54,
+            "text": "SUMMARY",
+            "confidence": null,
+            "bbox": {
+                "x1": 132.0,
+                "y1": 1310.0,
+                "x2": 338.0,
+                "y2": 1350.0,
+                "width": 206.0,
+                "height": 40.0
+            },
+            "center": {
+                "x": 235.0,
+                "y": 1330.0
+            }
+        },
+        {
+            "id": 55,
+            "text": "VAT [%]",
+            "confidence": null,
+            "bbox": {
+                "x1": 658.0,
+                "y1": 1402.0,
+                "x2": 766.0,
+                "y2": 1432.0,
+                "width": 108.0,
+                "height": 30.0
+            },
+            "center": {
+                "x": 712.0,
+                "y": 1417.0
+            }
+        },
+        {
+            "id": 56,
+            "text": "Net worth",
+            "confidence": null,
+            "bbox": {
+                "x1": 952.0,
+                "y1": 1402.0,
+                "x2": 1084.0,
+                "y2": 1428.0,
+                "width": 132.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1018.0,
+                "y": 1415.0
+            }
+        },
+        {
+            "id": 57,
+            "text": "VAT",
+            "confidence": null,
+            "bbox": {
+                "x1": 1220.0,
+                "y1": 1402.0,
+                "x2": 1274.0,
+                "y2": 1428.0,
+                "width": 54.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1247.0,
+                "y": 1415.0
+            }
+        },
+        {
+            "id": 58,
+            "text": "Gross worth",
+            "confidence": null,
+            "bbox": {
+                "x1": 1386.0,
+                "y1": 1402.0,
+                "x2": 1544.0,
+                "y2": 1428.0,
+                "width": 158.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1465.0,
+                "y": 1415.0
+            }
+        },
+        {
+            "id": 59,
+            "text": "10%",
+            "confidence": null,
+            "bbox": {
+                "x1": 684.0,
+                "y1": 1464.0,
+                "x2": 738.0,
+                "y2": 1490.0,
+                "width": 54.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 711.0,
+                "y": 1477.0
+            }
+        },
+        {
+            "id": 60,
+            "text": "5 458,46",
+            "confidence": null,
+            "bbox": {
+                "x1": 980.0,
+                "y1": 1462.0,
+                "x2": 1086.0,
+                "y2": 1490.0,
+                "width": 106.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1033.0,
+                "y": 1476.0
+            }
+        },
+        {
+            "id": 61,
+            "text": "545,85",
+            "confidence": null,
+            "bbox": {
+                "x1": 1190.0,
+                "y1": 1464.0,
+                "x2": 1274.0,
+                "y2": 1490.0,
+                "width": 84.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 1232.0,
+                "y": 1477.0
+            }
+        },
+        {
+            "id": 62,
+            "text": "004,31",
+            "confidence": null,
+            "bbox": {
+                "x1": 1459.0,
+                "y1": 1460.0,
+                "x2": 1544.0,
+                "y2": 1491.0,
+                "width": 85.0,
+                "height": 31.0
+            },
+            "center": {
+                "x": 1501.5,
+                "y": 1475.5
+            }
+        },
+        {
+            "id": 63,
+            "text": "Total",
+            "confidence": null,
+            "bbox": {
+                "x1": 514.0,
+                "y1": 1524.0,
+                "x2": 584.0,
+                "y2": 1550.0,
+                "width": 70.0,
+                "height": 26.0
+            },
+            "center": {
+                "x": 549.0,
+                "y": 1537.0
+            }
+        },
+        {
+            "id": 64,
+            "text": "$ 5 458,46",
+            "confidence": null,
+            "bbox": {
+                "x1": 944.0,
+                "y1": 1523.0,
+                "x2": 1084.0,
+                "y2": 1551.0,
+                "width": 140.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1014.0,
+                "y": 1537.0
+            }
+        },
+        {
+            "id": 65,
+            "text": "$ 545,85",
+            "confidence": null,
+            "bbox": {
+                "x1": 1158.0,
+                "y1": 1524.0,
+                "x2": 1274.0,
+                "y2": 1552.0,
+                "width": 116.0,
+                "height": 28.0
+            },
+            "center": {
+                "x": 1216.0,
+                "y": 1538.0
+            }
+        },
+        {
+            "id": 66,
+            "text": "$ 6 004,31",
+            "confidence": null,
+            "bbox": {
+                "x1": 1404.0,
+                "y1": 1523.0,
+                "x2": 1545.0,
+                "y2": 1553.0,
+                "width": 141.0,
+                "height": 30.0
+            },
+            "center": {
+                "x": 1474.5,
+                "y": 1538.0
+            }
+        },
+        {
+            "id": 67,
+            "text": "Qty",
+            "confidence": null,
+            "bbox": {
+                "x1": 692.19,
+                "y1": 864.13,
+                "x2": 748.81,
+                "y2": 902.87,
+                "width": 56.62,
+                "height": 38.74
+            },
+            "center": {
+                "x": 720.5,
+                "y": 883.5
+            }
+        }
+    ],
+    "lines": [
+        {
+            "line_id": 1,
+            "text": "Invoice no: 58805260",
+            "detection_ids": [
+                1
+            ],
+            "bbox": {
+                "x1": 132.0,
+                "y1": 71.0,
+                "x2": 555.0,
+                "y2": 113.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 2,
+            "text": "Date of issue: 03/07/2019",
+            "detection_ids": [
+                2,
+                3
+            ],
+            "bbox": {
+                "x1": 135.0,
+                "y1": 143.0,
+                "x2": 1009.0,
+                "y2": 181.0
+            },
+            "detection_count": 2
+        },
+        {
+            "line_id": 3,
+            "text": "Seller: Client:",
+            "detection_ids": [
+                4,
+                5
+            ],
+            "bbox": {
+                "x1": 134.0,
+                "y1": 451.0,
+                "x2": 977.0,
+                "y2": 494.0
+            },
+            "detection_count": 2
+        },
+        {
+            "line_id": 4,
+            "text": "Murray-Parsons James, Johnson and Martin",
+            "detection_ids": [
+                6,
+                7
+            ],
+            "bbox": {
+                "x1": 142.0,
+                "y1": 518.0,
+                "x2": 1239.0,
+                "y2": 557.0
+            },
+            "detection_count": 2
+        },
+        {
+            "line_id": 5,
+            "text": "98850 Fisher Pines Apt: 122 57002 James Glens",
+            "detection_ids": [
+                8,
+                9
+            ],
+            "bbox": {
+                "x1": 141.0,
+                "y1": 554.0,
+                "x2": 1137.0,
+                "y2": 593.0
+            },
+            "detection_count": 2
+        },
+        {
+            "line_id": 6,
+            "text": "New Jeffreyland, WI 22568 Elizabethfort, NV 49326",
+            "detection_ids": [
+                10,
+                11
+            ],
+            "bbox": {
+                "x1": 143.0,
+                "y1": 590.0,
+                "x2": 1201.0,
+                "y2": 632.0
+            },
+            "detection_count": 2
+        },
+        {
+            "line_id": 7,
+            "text": "Tax Id: 932-94-1632 Tax Id: 967-90-8360",
+            "detection_ids": [
+                12,
+                13
+            ],
+            "bbox": {
+                "x1": 144.0,
+                "y1": 666.0,
+                "x2": 1150.0,
+                "y2": 698.0
+            },
+            "detection_count": 2
+        },
+        {
+            "line_id": 8,
+            "text": "IBAN: GB8SETV11072777524235",
+            "detection_ids": [
+                14
+            ],
+            "bbox": {
+                "x1": 142.0,
+                "y1": 702.0,
+                "x2": 642.0,
+                "y2": 734.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 9,
+            "text": "ITEMS",
+            "detection_ids": [
+                15
+            ],
+            "bbox": {
+                "x1": 135.0,
+                "y1": 779.0,
+                "x2": 259.0,
+                "y2": 817.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 10,
+            "text": "No_ Description Qty UM Net price Net worth VAT [%] Gross",
+            "detection_ids": [
+                16,
+                17,
+                67,
+                18,
+                19,
+                20,
+                21,
+                22
+            ],
+            "bbox": {
+                "x1": 162.0,
+                "y1": 864.13,
+                "x2": 1542.0,
+                "y2": 902.87
+            },
+            "detection_count": 8
+        },
+        {
+            "line_id": 11,
+            "text": "worth",
+            "detection_ids": [
+                23
+            ],
+            "bbox": {
+                "x1": 1462.0,
+                "y1": 896.0,
+                "x2": 1540.0,
+                "y2": 922.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 12,
+            "text": "10-Core Gaming Computer 1,00 each 618,49 618,49 10% 680,34",
+            "detection_ids": [
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30
+            ],
+            "bbox": {
+                "x1": 243.0,
+                "y1": 951.0,
+                "x2": 1540.0,
+                "y2": 989.0
+            },
+            "detection_count": 7
+        },
+        {
+            "line_id": 13,
+            "text": "Desktop PC Tower 3TB Quad",
+            "detection_ids": [
+                31
+            ],
+            "bbox": {
+                "x1": 244.0,
+                "y1": 983.0,
+                "x2": 576.0,
+                "y2": 1012.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 14,
+            "text": "16GB DDR4 AMD Graphics WIFI",
+            "detection_ids": [
+                32
+            ],
+            "bbox": {
+                "x1": 244.0,
+                "y1": 1012.0,
+                "x2": 608.0,
+                "y2": 1042.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 15,
+            "text": "PC",
+            "detection_ids": [
+                33
+            ],
+            "bbox": {
+                "x1": 244.0,
+                "y1": 1042.0,
+                "x2": 280.0,
+                "y2": 1070.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 16,
+            "text": "2 Ryzen Gaming Computer 5,00 each 752,00 3 760,00 10% 136,00",
+            "detection_ids": [
+                34,
+                35,
+                36,
+                37,
+                38,
+                39,
+                40,
+                41
+            ],
+            "bbox": {
+                "x1": 173.0,
+                "y1": 1100.0,
+                "x2": 1540.0,
+                "y2": 1133.0
+            },
+            "detection_count": 8
+        },
+        {
+            "line_id": 17,
+            "text": "3 Custom Gaming Desktop PC 3,00 each 359,99 1 079,97 10% 1 187,97",
+            "detection_ids": [
+                42,
+                43,
+                44,
+                45,
+                46,
+                47,
+                48,
+                49
+            ],
+            "bbox": {
+                "x1": 173.0,
+                "y1": 1161.0,
+                "x2": 1540.0,
+                "y2": 1197.0
+            },
+            "detection_count": 8
+        },
+        {
+            "line_id": 18,
+            "text": "Computer Core i5 4690, RX",
+            "detection_ids": [
+                50,
+                51
+            ],
+            "bbox": {
+                "x1": 243.0,
+                "y1": 1191.0,
+                "x2": 578.0,
+                "y2": 1223.0
+            },
+            "detection_count": 2
+        },
+        {
+            "line_id": 19,
+            "text": "470, 8GB RAM",
+            "detection_ids": [
+                52,
+                53
+            ],
+            "bbox": {
+                "x1": 244.0,
+                "y1": 1220.0,
+                "x2": 412.0,
+                "y2": 1246.0
+            },
+            "detection_count": 2
+        },
+        {
+            "line_id": 20,
+            "text": "SUMMARY",
+            "detection_ids": [
+                54
+            ],
+            "bbox": {
+                "x1": 132.0,
+                "y1": 1310.0,
+                "x2": 338.0,
+                "y2": 1350.0
+            },
+            "detection_count": 1
+        },
+        {
+            "line_id": 21,
+            "text": "VAT [%] Net worth VAT Gross worth",
+            "detection_ids": [
+                55,
+                56,
+                57,
+                58
+            ],
+            "bbox": {
+                "x1": 658.0,
+                "y1": 1402.0,
+                "x2": 1544.0,
+                "y2": 1432.0
+            },
+            "detection_count": 4
+        },
+        {
+            "line_id": 22,
+            "text": "10% 5 458,46 545,85 004,31",
+            "detection_ids": [
+                59,
+                60,
+                61,
+                62
+            ],
+            "bbox": {
+                "x1": 684.0,
+                "y1": 1460.0,
+                "x2": 1544.0,
+                "y2": 1491.0
+            },
+            "detection_count": 4
+        },
+        {
+            "line_id": 23,
+            "text": "Total $ 5 458,46 $ 545,85 $ 6 004,31",
+            "detection_ids": [
+                63,
+                64,
+                65,
+                66
+            ],
+            "bbox": {
+                "x1": 514.0,
+                "y1": 1523.0,
+                "x2": 1545.0,
+                "y2": 1553.0
+            },
+            "detection_count": 4
+        }
+    ],
+    "blocks": [
+        {
+            "block_id": 1,
+            "text": "Invoice no: 58805260\nDate of issue: 03/07/2019",
+            "line_ids": [
+                1,
+                2
+            ],
+            "bbox": {
+                "x1": 132.0,
+                "y1": 71.0,
+                "x2": 1009.0,
+                "y2": 181.0
+            },
+            "line_count": 2
+        },
+        {
+            "block_id": 2,
+            "text": "Seller: Client:\nMurray-Parsons James, Johnson and Martin\n98850 Fisher Pines Apt: 122 57002 James Glens\nNew Jeffreyland, WI 22568 Elizabethfort, NV 49326\nTax Id: 932-94-1632 Tax Id: 967-90-8360\nIBAN: GB8SETV11072777524235\nITEMS\nNo_ Description Qty UM Net price Net worth VAT [%] Gross\nworth\n10-Core Gaming Computer 1,00 each 618,49 618,49 10% 680,34\nDesktop PC Tower 3TB Quad\n16GB DDR4 AMD Graphics WIFI\nPC\n2 Ryzen Gaming Computer 5,00 each 752,00 3 760,00 10% 136,00\n3 Custom Gaming Desktop PC 3,00 each 359,99 1 079,97 10% 1 187,97\nComputer Core i5 4690, RX\n470, 8GB RAM",
+            "line_ids": [
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17,
+                18,
+                19
+            ],
+            "bbox": {
+                "x1": 134.0,
+                "y1": 451.0,
+                "x2": 1542.0,
+                "y2": 1246.0
+            },
+            "line_count": 17
+        },
+        {
+            "block_id": 3,
+            "text": "SUMMARY\nVAT [%] Net worth VAT Gross worth\n10% 5 458,46 545,85 004,31\nTotal $ 5 458,46 $ 545,85 $ 6 004,31",
+            "line_ids": [
+                20,
+                21,
+                22,
+                23
+            ],
+            "bbox": {
+                "x1": 132.0,
+                "y1": 1310.0,
+                "x2": 1545.0,
+                "y2": 1553.0
+            },
+            "line_count": 4
+        }
+    ],
+    "tables": [
+        {
+            "table_id": 1,
+            "line_ids": [
+                3,
+                4,
+                5,
+                6,
+                7
+            ],
+            "bbox": {
+                "x1": 134.0,
+                "y1": 451.0,
+                "x2": 1239.0,
+                "y2": 698.0
+            },
+            "row_count_estimate": 5,
+            "type": "potential_table"
+        },
+        {
+            "table_id": 2,
+            "line_ids": [
+                10,
+                12
+            ],
+            "bbox": {
+                "x1": 162.0,
+                "y1": 864.13,
+                "x2": 1542.0,
+                "y2": 989.0
+            },
+            "row_count_estimate": 2,
+            "type": "potential_table"
+        },
+        {
+            "table_id": 3,
+            "line_ids": [
+                16,
+                17,
+                18,
+                19
+            ],
+            "bbox": {
+                "x1": 173.0,
+                "y1": 1100.0,
+                "x2": 1540.0,
+                "y2": 1246.0
+            },
+            "row_count_estimate": 4,
+            "type": "potential_table"
+        },
+        {
+            "table_id": 4,
+            "line_ids": [
+                21,
+                22,
+                23
+            ],
+            "bbox": {
+                "x1": 514.0,
+                "y1": 1402.0,
+                "x2": 1545.0,
+                "y2": 1553.0
+            },
+            "row_count_estimate": 3,
+            "type": "potential_table"
+        }
+    ]
+}

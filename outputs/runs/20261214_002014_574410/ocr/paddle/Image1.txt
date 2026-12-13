@@ -1,0 +1,23 @@
+Invoice no: 58805260
+Date of issue:  |  03/07/2019
+Seller:  |  Client:
+Murray-Parsons  |  James, Johnson and Martin
+98850 Fisher Pines Apt. 122  |  57002 James Glens
+New Jeffreyland, WI 22568  |  Elizabethfort, NV 49326
+Tax Id: 932-94-1632  |  Tax Id: 967-90-8360
+IBAN: GB85ETVV11072777524235
+ITEMS
+No.  |  Description  |  Qty  |  UM  |  Net price  |  Net worth  |  VAT [%]  |  Gross
+worth
+1.  |  10-Core Gaming Computer  |  1,00  |  each  |  618,49  |  618,49  |  10%  |  680,34
+Desktop PC Tower 3TB Quad
+16GB DDR4 AMD Graphics WIFI
+PC
+2.  |  Ryzen Gaming Computer  |  5,00  |  each  |  752,00  |  3 760,00  |  10%  |  4 136,00
+3.  |  Custom Gaming Desktop PC  |  3,00  |  each  |  359,99  |  1 079,97  |  10%  |  1 187,97
+Computer - Core i5 4690, RX
+470, 8GB RAM
+SUMMARY
+VAT [%]  |  Net worth  |  VAT  |  Gross worth
+10%  |  5 458,46  |  545,85  |  6 004,31
+Total  |  $ 5 458,46  |  $ 545,85  |  $ 6 004,31

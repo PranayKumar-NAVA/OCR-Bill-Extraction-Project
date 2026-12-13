@@ -1,0 +1,23 @@
+Invoiceno:58805260
+Date ofissue:  |  03/07/2019
+Seller:  |  Client:
+Murray-Parsons  |  James,JohnsonandMartin
+98850FisherPinesApt.122  |  57002JamesGlens
+NewJeffreyland,Wl22568  |  Elizabethfort,NV49326
+Taxld:932-94-1632  |  Taxld:967-90-8360
+IBAN:GB85ETVV11072777524235
+ITEMS
+No.  |  Description  |  Qty  |  UM  |  Net price  |  Net worth  |  VAT[%]  |  Gross
+worth
+1.  |  10-Core Gaming Computer  |  1,00  |  each  |  618,49  |  618,49  |  10%  |  680,34
+DesktopPCTower3TBQuad
+16GBDDR4AMDGraphicsWIFI
+PC
+2.  |  RyzenGamingComputer  |  5,00  |  each  |  752,00  |  3760,00  |  10%  |  4 136,00
+3.  |  CustomGamingDesktopPC  |  3,00  |  each  |  359,99  |  1 079,97  |  10%  |  1 187,97
+Computer-Corei54690,Rx
+470,8GBRAM
+SUMMARY
+VAT [%]  |  Networth  |  VAT  |  Grossworth
+10%  |  5 458,46  |  545,85  |  6004,31
+Total  |  $ 5 458,46  |  $545,85  |  $6004,31

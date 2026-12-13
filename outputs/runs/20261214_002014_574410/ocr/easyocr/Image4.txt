@@ -1,0 +1,30 @@
+Invoice no: 39280409
+Date of issue:  |  07/06/2014
+Seller:  |  Client:
+Davis PLC  |  Bailey-Harris
+72057 Castillo Via  |  106 Michael Street
+Deniseshire, KY 95233  |  North William, DC 96680
+Tax Id: 938-79-9168  |  Tax Id: 965-83-8071
+IBAN: GB3IWJUU70698169375316
+ITEMS
+No_  |  Description  |  Qty  |  UM  |  Net price  |  Net worth  |  VAT [%]  |  Gross
+worth
+1  |  Chindi Rugs Carpet New Design  |  2,00  |  each  |  29,99  |  59,98  |  10%  |  65,98
+Bohemian Garden Yoga Mat
+Indian Kilim Counterpane
+2  |  Xmas Christmas Rug Carpet  |  3,00  |  each  |  37,31  |  111,93  |  10%  |  123,12
+Cartoon Bedroom Kids Play Mat
+Soft Flannel Area Rugs
+3  |  Bohemian Rag Rug- Woven  |  2,00  |  each  |  23,39  |  46,78  |  10%  |  51,46
+Chindi Dari Living Room Rug
+Hand-Woven Carpet Rug-Mats
+Rug Beni Ourain, Moroccan  |  3,00  |  each  |  450,00  |  1 350,00  |  10%  |  1 485,00
+Handmade 100% Wool Area
+Rug Berber Beni Ouarain Carpet
+5_  |  40xl2OCM Christmas Door Mat  |  2,00  |  each  |  18,99  |  37,98  |  10%  |  41,78
+Kitchen Floor Area Rug
+Bedroom  |  Living Room Carpet
+SUMMARY
+VAT [%]  |  Net worth  |  VAT  |  Gross worth
+10%  |  1 606,67  |  160,67  |  1 767,34
+Total  |  $ 1 606,67  |  $ 160,67  |  $ 1 767,34

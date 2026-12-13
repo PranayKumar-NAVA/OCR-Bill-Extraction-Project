@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.0",
+  "document": {
+    "title": "Sure 291-Wins Fun",
+    "system": "ORACLE",
+    "document_type": "Pick List-All Accepted Items"
+  },
+  "order_types": [
+    {
+      "order_type": "Delivery",
+      "shipping_groups": [
+        {
+          "shipping_method": "UPS Second Day Air",
+          "items": [
+            {
+              "item_id": "1004",
+              "description": "BLKWHITE CAPSLEEVE DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001227",
+              "received_date": "8/24/16",
+              "quantity": 1,
+              "raw_text": "1004 BLKWHITE CAPSLEEVE DRESS 25099 0999001001227 8/24/16 1"
+            },
+            {
+              "item_id": "1005",
+              "description": "PEASANT TOP JERSEY DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001227",
+              "received_date": "8/24/16",
+              "quantity": 1,
+              "raw_text": "1005 PEASANT TOP JERSEY DRESS 25099 0999001001227 8/24/16 1"
+            }
+          ],
+          "total_quantity": 2
+        },
+        {
+          "shipping_method": "USPS Express Mail",
+          "items": [
+            {
+              "item_id": "330401",
+              "description": "Back S Teo Shirt",
+              "style": "330000",
+              "dimension": "ColorBLACK",
+              "department": "730",
+              "order_id": "0999001001221",
+              "received_date": "8/23/16",
+              "quantity": 1,
+              "raw_text": "330401 Back S Teo Shirt 330000 ColorBLACK 730 0999001001221 8/23/16 1",
+              "notes": "Continuation text: Size-S"
+            }
+          ],
+          "total_quantity": 1
+        },
+        {
+          "shipping_method": "USPS Parcel Post",
+          "items": [
+            {
+              "item_id": "1004",
+              "description": "BLK WHITE CAP SLEEVE DRESS",
+              "style": "25000",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001212",
+              "received_date": "8/22/16",
+              "quantity": 1,
+              "raw_text": "1004 BLK WHITE CAP SLEEVE DRESS 25000 0999001001212 8/22/16 1"
+            },
+            {
+              "item_id": "1004",
+              "description": "BLK WHITE CAP SLEEVE DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0909001001212",
+              "received_date": "8/22/16",
+              "quantity": 1,
+              "raw_text": "1004 BLK WHITE CAP SLEEVE DRESS 25099 0909001001212 8/22/16 1"
+            }
+          ],
+          "total_quantity": 2
+        },
+        {
+          "shipping_method": "USPS Priority Mail",
+          "items": [
+            {
+              "item_id": "1004",
+              "description": "BLK WHTE CAP SLEEVE DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001214",
+              "received_date": "8/22/16",
+              "quantity": 1,
+              "raw_text": "1004 BLK WHTE CAP SLEEVE DRESS 25099 0999001001214 8/22/16 1"
+            },
+            {
+              "item_id": "1005",
+              "description": "PEASANT TOP JERSEY DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001214",
+              "received_date": "8/22/16",
+              "quantity": 1,
+              "raw_text": "1005 PEASANT TOP JERSEY DRESS 25099 0999001001214 8/22/16 1"
+            },
+            {
+              "item_id": "1006",
+              "description": "ROLLSLLEVE SWEATER DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001215",
+              "received_date": "8/23/16",
+              "quantity": null,
+              "raw_text": "1006 ROLLSLLEVE SWEATER DRESS 25099 0999001001215 8/23/16",
+              "notes": "Quantity is not present in the supplied ground-truth text."
+            },
+            {
+              "item_id": "1006",
+              "description": "ROLL SLEEVE SWEATER DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001215",
+              "received_date": "8/23/16",
+              "quantity": 1,
+              "raw_text": "1006 ROLL SLEEVE SWEATER DRESS 25099 0999001001215 8/23/16 1"
+            }
+          ],
+          "total_quantity": 4
+        }
+      ],
+      "declared_total_quantity": null
+    },
+    {
+      "order_type": "Transfer Pickup",
+      "shipping_groups": [
+        {
+          "shipping_method": null,
+          "items": [
+            {
+              "item_id": "1002",
+              "description": "COTTON JERSEY TIERED DRESS",
+              "style": "25005",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001211",
+              "received_date": "8/22/16",
+              "quantity": 1,
+              "raw_text": "1002 COTTON JERSEY TIERED DRESS 25005 0999001001211 8/22/16 1"
+            },
+            {
+              "item_id": "1002",
+              "description": "COTTON JERSEY TERED DRESS",
+              "style": "25005",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001211",
+              "received_date": "8/22/16",
+              "quantity": 1,
+              "raw_text": "1002 COTTON JERSEY TERED DRESS 25005 0999001001211 8/22/16 1"
+            },
+            {
+              "item_id": "1004",
+              "description": "BLK WHITE CAP SLEEVE DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001213",
+              "received_date": "8/22/16",
+              "quantity": 1,
+              "raw_text": "1004 BLK WHITE CAP SLEEVE DRESS 25099 0999001001213 8/22/16 1"
+            },
+            {
+              "item_id": "330401",
+              "description": "Back S Tee Shirt",
+              "style": "330000",
+              "dimension": "ColorBLACK",
+              "department": "730",
+              "order_id": "0999001001219",
+              "received_date": "8/23/16",
+              "quantity": 1,
+              "raw_text": "330401 Back S Tee Shirt 330000 ColorBLACK 730 0999001001219 8/23/16 1",
+              "notes": "Continuation text: Size-S"
+            },
+            {
+              "item_id": "1004",
+              "description": "BLK WHITE CAP SLEEVE DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001222",
+              "received_date": "8/24/16",
+              "quantity": 1,
+              "raw_text": "1004 BLK WHITE CAP SLEEVE DRESS 25099 0999001001222 8/24/16 1"
+            },
+            {
+              "item_id": "1005",
+              "description": "PEASANT TOP JERSEY DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "099900100121222",
+              "received_date": "8/24/16",
+              "quantity": 1,
+              "raw_text": "1005 PEASANT TOP JERSEY DRESS 25099 099900100121222 8/24/16 1",
+              "notes": "Order ID reproduced exactly as supplied; verify possible extra digits."
+            },
+            {
+              "item_id": "1002",
+              "description": "COTTON JERSEY TIERED DRESS",
+              "style": "25005",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001222",
+              "received_date": "8/24/16",
+              "quantity": 1,
+              "raw_text": "1002 COTTON JERSEY TIERED DRESS 25005 0999001001222 8/24/16 1"
+            },
+            {
+              "item_id": "330401",
+              "description": "Back STee Shirt",
+              "style": "330000",
+              "dimension": "ColorBLACK",
+              "department": "730",
+              "order_id": "0999001001222",
+              "received_date": "8/24/16",
+              "quantity": null,
+              "raw_text": "330401 Back STee Shirt 330000 ColorBLACK 730 0999001001222 8/24/16",
+              "notes": "Quantity is not present in the supplied ground-truth text; continuation text: Size-S."
+            },
+            {
+              "item_id": "1003",
+              "description": "TIE WIAST SHIRT DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001223",
+              "received_date": "8/24/16",
+              "quantity": 1,
+              "raw_text": "1003 TIE WIAST SHIRT DRESS 25099 0999001001223 8/24/16 1"
+            },
+            {
+              "item_id": "1005",
+              "description": "PEASANT TOP JERSEY DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001223",
+              "received_date": "8/24/16",
+              "quantity": 1,
+              "raw_text": "1005 PEASANT TOP JERSEY DRESS 25099 0999001001223 8/24/16 1"
+            },
+            {
+              "item_id": "1004",
+              "description": "DLK WHITE CAP SLEEVE DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001223",
+              "received_date": "8/24/16",
+              "quantity": 1,
+              "raw_text": "1004 DLK WHITE CAP SLEEVE DRESS 25099 0999001001223 8/24/16 1"
+            },
+            {
+              "item_id": "1004",
+              "description": "BLK WHITE CAP SLEEVE DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001223",
+              "received_date": "8/24/16",
+              "quantity": 1,
+              "raw_text": "1004 BLK WHITE CAP SLEEVE DRESS 25099 0999001001223 8/24/16 1"
+            }
+          ],
+          "total_quantity": 12
+        },
+        {
+          "shipping_method": "UPS Next Day Air",
+          "items": [
+            {
+              "item_id": "1002",
+              "description": "COTTON JERSEY TIERED DRESS",
+              "style": "25005",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001225",
+              "received_date": "8/24/16",
+              "quantity": 1,
+              "raw_text": "1002 COTTON JERSEY TIERED DRESS 25005 0999001001225 8/24/16 1"
+            },
+            {
+              "item_id": "1003",
+              "description": "TIC WAIST SHIRT DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001225",
+              "received_date": "8/24/16",
+              "quantity": 1,
+              "raw_text": "1003 TIC WAIST SHIRT DRESS 25099 0999001001225 8/24/16 1"
+            }
+          ],
+          "total_quantity": 2
+        },
+        {
+          "shipping_method": "USPS Parcel Post",
+          "items": [
+            {
+              "item_id": "1004",
+              "description": "BLK WHITE CAP SLEEVE DRESS",
+              "style": "25099",
+              "dimension": null,
+              "department": null,
+              "order_id": "0999001001226",
+              "received_date": "8/24/16",
+              "quantity": 1,
+              "raw_text": "1004 BLK WHITE CAP SLEEVE DRESS 25099 0999001001226 8/24/16 1"
+            }
+          ],
+          "total_quantity": null
+        }
+      ],
+      "declared_total_quantity": null
+    }
+  ],
+  "ground_truth_notes": [
+    "Values and spelling are transcribed from the user-provided ground-truth text, not corrected using OCR predictions.",
+    "Missing item quantities are null.",
+    "The Delivery USPS Priority Mail group declares Total 4; its four listed rows include one row with no quantity in the supplied text.",
+    "The Transfer Pickup first group declares Total 12, matching the 12 listed item rows. Its shipping method is blank in the supplied text.",
+    "The final Transfer Pickup USPS Parcel Post group has no total shown in the supplied text.",
+    "The ground-truth text does not explicitly provide a document-level total."
+  ]
+}

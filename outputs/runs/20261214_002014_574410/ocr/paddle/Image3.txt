@@ -1,0 +1,40 @@
+Stowe: 291- Weas Furs
+ORACLE'  |  Pick List - All Accepted Items
+Order Type: Delivery
+Shipping Method  |  Item ID  |  Description  |  Style  |  Dimension  |  Department  |  Order ID  |  Received Date  |  Quantity
+UPS Second Day Air  |  1004  |  BLK WHITE CAP SLEEVE ORESS  |  25099  |  0999001001227  |  8/24/16  |  1
+1005  |  PEASANT TOP JERSEY DRESS  |  25099  |  0999001001227  |  8/24/16  |  1
+Total  |  2
+USPS Express Mal  |  330401  |  Black S Tee Shit  |  330000  |  ColorBLACK  |  730  |  0999001001221  |  8/23/16  |  1
+Size:5
+Total  |  1
+USPS Parcel Post  |  1004  |  BLK WHITE CAP SLEEVE DRESS  |  25093  |  0999001001212  |  8/22/16  |  1
+1004  |  BLK WHITE CAP SLEEVE DRESS  |  25093  |  0999001001212  |  8/22/16  |  1
+Total  |  2
+USPS PéorityMail  |  1004  |  BLK WHITE CAP SLEEVE DRESS  |  25009  |  0999001001214  |  8/22/16  |  1
+1005  |  PEASANT TOP JERSEY DRESS  |  25093  |  0990001001214  |  8/22/16  |  1
+1005  |  ROLL SLEEVE SWEATER DRESS  |  25023  |  0990001001215  |  8/23/16  |  1
+1006  |  ROLL SLEEVE SWEATER DRESS  |  25093  |  0999001001215  |  8/23/16  |  1
+Total
+Order Type: Transfer Pickup
+Shipping Method  |  Item ID  |  Description  |  Style  |  Dimension  |  Department  |  Order ID  |  Received Date  |  Quantity
+1002  |  COTTON JERSEY TIERED DRESS  |  25005  |  0999001001211  |  8/22/16  |  1
+1002  |  COTTONJERSEY TIERED DRESS  |  25005  |  0999001001211  |  8/22/16  |  1
+1004  |  BLK WHITE CAP SLEEVE DRESS  |  25099  |  0999001001213  |  8/22/16  |  1
+330401  |  Black S Tee Shin  |  330000  |  ColorBLACK  |  730  |  0999001001219  |  8/23/16  |  1
+Sze:S
+1004  |  BLK WHITE CAP SLEEVE ORESS  |  25099  |  0999001001222  |  8/24/16  |  1
+1005  |  PEASANT TOP JERSEY DRESS  |  25099  |  0999001001222  |  8/24/16  |  1
+1002  |  COTTON JERSEY TIERED DRESS  |  25005  |  0999001001222  |  8/24/16  |  1
+330401  |  Black 5 Tee Shit  |  330000  |  ColorBLACK  |  730  |  0999001001222  |  8/24/16  |  1
+52e:5
+1003  |  TIE WAIST SHIRT DRESS  |  25093  |  0999001001223  |  8/24/16  |  1
+1005  |  PEASANT TOP JERSEY DRESS  |  25099  |  0999001001223  |  5/24/16  |  1
+1004  |  DLK WHITE CAP SLEEVE ORESS  |  25099  |  0999001001223  |  8/24/16  |  1
+1004  |  BLK WHITE CAP SLEEVE DRESS  |  25099  |  0999001001228  |  8/24/16  |  1
+Total  |  12
+UPS Next Day Air  |  1002  |  COTTONJERSEY TIERED DRESS  |  25005  |  0999001001225  |  8/24/15  |  1
+1003  |  TIE WAIST SHIRT DRESS  |  25099  |  0999001001225  |  8/24/15  |  1
+Total  |  2
+USPS Parcel Post  |  1004  |  BLK WHITE CAP SLEEVE DRESS  |  25099  |  0999001001226  |  8/24/16  |  1
+Run Doe: 8025/96 3:01 PM  |  Page 1 of 2

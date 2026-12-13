@@ -1,0 +1,36 @@
+Invoiceno:58097062
+Date ofissue:  |  04/05/2013
+Seller:  |  Client:
+Wright-Alvarez  |  Harper-Flynn
+8309BernardVillageApt.284  |  753AcevedoCrossroadSuite727
+Robinsonshire,VT35375  |  West Marcus,NY 87119
+Taxld:922-84-4511  |  Taxld:964-84-7884
+IBAN:GB79CMCC33561352409593
+ITEMS
+No.  |  Description  |  Qty  |  UM  |  Net price  |  Networth  |  VAT[%]  |  Gross
+worth
+1.  |  YILONG 4'x6'YellowHandmade  |  1,00  |  each  |  3600,00  |  3 600,00  |  10%  |  3960,00
+Carpet Dining Room Hand
+Knotted SilkRugs083B
+2.  |  Cartoon RabbitPrinted Round  |  3,00  |  each  |  177,08  |  531,24  |  10%  |  584,36
+CarpetAreaRug ChildrenPlay
+TentFloorMatRug
+3.  |  BeigeColorHandKnotted2'x4'  |  4,00  |  each  |  170,00  |  680,00  |  10%  |  748,00
+AfghanKilimRugCarpet
+Traditional GhazniFloral
+4.  |  ChefPatternKitchenFloorRugs  |  2,00  |  each  |  15,96  |  31,92  |  10%  |  35,11
+CarpetBlanketAreaMatsHome
+Supply40x60cm
+5.  |  YILONG6'x9'HandmadeSilk  |  2,00  |  each  |  12 000,00  |  24 000,00  |  10%  |  26 400,00
+Area Rug Chinese Art Deco
+ClassicIndoor Carpet
+6.  |  HomeChristmasSantaClaus  |  2,00  |  each  |  13,09  |  26,18  |  10%  |  28,80
+Anti-slipRoomFloorMatDecor
+CarpetRugXmas Decor
+7.  |  NewDesignRectangularHand  |  2,00  |  each  |  29,99  |  59,98  |  10%  |  65,98
+Woven Chindi Rag Rug Floor
+HandmadeCarpetAztecMat
+SUMMARY
+VAT[%]  |  Net worth  |  VAT  |  Gross worth
+10%  |  28 929,32  |  2 892,93  |  31 822,25
+Total  |  $ 28929,32  |  $2892,93  |  $ 31822,25

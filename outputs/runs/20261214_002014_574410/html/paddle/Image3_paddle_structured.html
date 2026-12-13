@@ -1,0 +1,2213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Image3_paddle</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 20px;
+        background: #e5e5e5;
+        overflow: auto;
+        font-family: Arial, sans-serif;
+    }
+
+    .document {
+        position: relative;
+        width: 1533.0px;
+        height: 1130.0px;
+        background: white;
+        margin: 0 auto;
+        overflow: visible;
+    }
+
+    .text-block {
+        position: absolute;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        font-weight: normal;
+        display: flex;
+        align-items: center;
+        overflow: visible;
+        color: black;
+    }
+
+    .fit-text {
+        display: block;
+        flex: 0 0 auto;
+        width: max-content;
+        white-space: pre;
+        transform-origin: left center;
+    }
+</style>
+</head>
+
+<body>
+    <div class="document">
+        
+            <div class="text-block"
+                 data-detection-id="1"
+                 data-box-width="278.0"
+                 style="
+                    left: 40.0px;
+                    top: 42.0px;
+                    width: 278.0px;
+                    height: 50.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">ORACLE&#x27;</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="2"
+                 data-box-width="159.0"
+                 style="
+                    left: 1370.0px;
+                    top: 37.0px;
+                    width: 159.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Stowe: 291- Weas Furs</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="3"
+                 data-box-width="471.0"
+                 style="
+                    left: 549.0px;
+                    top: 51.0px;
+                    width: 471.0px;
+                    height: 41.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Pick List - All Accepted Items</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="4"
+                 data-box-width="226.0"
+                 style="
+                    left: 57.0px;
+                    top: 152.0px;
+                    width: 226.0px;
+                    height: 33.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Order Type: Delivery</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="5"
+                 data-box-width="175.0"
+                 style="
+                    left: 56.0px;
+                    top: 184.0px;
+                    width: 175.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Shipping Method</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="6"
+                 data-box-width="83.0"
+                 style="
+                    left: 243.0px;
+                    top: 184.0px;
+                    width: 83.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Item ID</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="7"
+                 data-box-width="116.0"
+                 style="
+                    left: 350.0px;
+                    top: 185.0px;
+                    width: 116.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Description</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="8"
+                 data-box-width="60.0"
+                 style="
+                    left: 691.0px;
+                    top: 182.0px;
+                    width: 60.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Style</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="9"
+                 data-box-width="112.0"
+                 style="
+                    left: 790.0px;
+                    top: 185.0px;
+                    width: 112.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Dimension</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="10"
+                 data-box-width="126.0"
+                 style="
+                    left: 924.0px;
+                    top: 185.0px;
+                    width: 126.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Department</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="11"
+                 data-box-width="95.0"
+                 style="
+                    left: 1064.0px;
+                    top: 183.0px;
+                    width: 95.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Order ID</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="12"
+                 data-box-width="154.0"
+                 style="
+                    left: 1229.0px;
+                    top: 181.0px;
+                    width: 154.0px;
+                    height: 30.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Received Date</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="13"
+                 data-box-width="92.0"
+                 style="
+                    left: 1416.0px;
+                    top: 184.0px;
+                    width: 92.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Quantity</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="14"
+                 data-box-width="171.0"
+                 style="
+                    left: 59.0px;
+                    top: 213.0px;
+                    width: 171.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">UPS Second Day Air</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="15"
+                 data-box-width="46.0"
+                 style="
+                    left: 246.0px;
+                    top: 212.0px;
+                    width: 46.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1004</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="16"
+                 data-box-width="283.0"
+                 style="
+                    left: 351.0px;
+                    top: 212.0px;
+                    width: 283.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">BLK WHITE CAP SLEEVE ORESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="17"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 211.0px;
+                    width: 59.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25099</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="18"
+                 data-box-width="135.0"
+                 style="
+                    left: 1067.0px;
+                    top: 212.0px;
+                    width: 135.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001227</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="19"
+                 data-box-width="68.0"
+                 style="
+                    left: 1230.0px;
+                    top: 213.0px;
+                    width: 68.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/24/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="20"
+                 data-box-width="18.0"
+                 style="
+                    left: 1489.0px;
+                    top: 214.0px;
+                    width: 18.0px;
+                    height: 19.0px;
+                    font-size: 14.82px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="21"
+                 data-box-width="46.0"
+                 style="
+                    left: 247.0px;
+                    top: 237.0px;
+                    width: 46.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1005</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="22"
+                 data-box-width="270.0"
+                 style="
+                    left: 351.0px;
+                    top: 237.0px;
+                    width: 270.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">PEASANT TOP JERSEY DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="23"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 236.0px;
+                    width: 59.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25099</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="24"
+                 data-box-width="133.0"
+                 style="
+                    left: 1068.0px;
+                    top: 238.0px;
+                    width: 133.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001227</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="25"
+                 data-box-width="69.0"
+                 style="
+                    left: 1229.0px;
+                    top: 236.0px;
+                    width: 69.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/24/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="26"
+                 data-box-width="16.0"
+                 style="
+                    left: 1490.0px;
+                    top: 238.0px;
+                    width: 16.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="27"
+                 data-box-width="60.0"
+                 style="
+                    left: 1335.0px;
+                    top: 260.0px;
+                    width: 60.0px;
+                    height: 30.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Total</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="28"
+                 data-box-width="22.0"
+                 style="
+                    left: 1487.0px;
+                    top: 261.0px;
+                    width: 22.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">2</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="29"
+                 data-box-width="163.0"
+                 style="
+                    left: 57.0px;
+                    top: 287.0px;
+                    width: 163.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">USPS Express Mal</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="30"
+                 data-box-width="66.0"
+                 style="
+                    left: 245.0px;
+                    top: 289.0px;
+                    width: 66.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">330401</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="31"
+                 data-box-width="143.0"
+                 style="
+                    left: 351.0px;
+                    top: 290.0px;
+                    width: 143.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Black S Tee Shit</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="32"
+                 data-box-width="67.0"
+                 style="
+                    left: 692.0px;
+                    top: 289.0px;
+                    width: 67.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">330000</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="33"
+                 data-box-width="113.0"
+                 style="
+                    left: 791.0px;
+                    top: 290.0px;
+                    width: 113.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">ColorBLACK</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="34"
+                 data-box-width="38.0"
+                 style="
+                    left: 924.0px;
+                    top: 290.0px;
+                    width: 38.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">730</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="35"
+                 data-box-width="133.0"
+                 style="
+                    left: 1067.0px;
+                    top: 290.0px;
+                    width: 133.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001221</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="36"
+                 data-box-width="69.0"
+                 style="
+                    left: 1229.0px;
+                    top: 289.0px;
+                    width: 69.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/23/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="37"
+                 data-box-width="17.0"
+                 style="
+                    left: 1489.0px;
+                    top: 292.0px;
+                    width: 17.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="38"
+                 data-box-width="60.0"
+                 style="
+                    left: 790.0px;
+                    top: 314.0px;
+                    width: 60.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Size:5</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="39"
+                 data-box-width="58.0"
+                 style="
+                    left: 1336.0px;
+                    top: 339.0px;
+                    width: 58.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Total</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="40"
+                 data-box-width="18.0"
+                 style="
+                    left: 1488.0px;
+                    top: 339.0px;
+                    width: 18.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="41"
+                 data-box-width="153.0"
+                 style="
+                    left: 57.0px;
+                    top: 367.0px;
+                    width: 153.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">USPS Parcel Post</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="42"
+                 data-box-width="45.0"
+                 style="
+                    left: 247.0px;
+                    top: 367.0px;
+                    width: 45.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1004</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="43"
+                 data-box-width="281.0"
+                 style="
+                    left: 352.0px;
+                    top: 368.0px;
+                    width: 281.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">BLK WHITE CAP SLEEVE DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="44"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 364.0px;
+                    width: 59.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25093</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="45"
+                 data-box-width="134.0"
+                 style="
+                    left: 1068.0px;
+                    top: 368.0px;
+                    width: 134.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001212</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="46"
+                 data-box-width="69.0"
+                 style="
+                    left: 1229.0px;
+                    top: 366.0px;
+                    width: 69.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/22/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="47"
+                 data-box-width="18.0"
+                 style="
+                    left: 1489.0px;
+                    top: 369.0px;
+                    width: 18.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="48"
+                 data-box-width="47.0"
+                 style="
+                    left: 246.0px;
+                    top: 390.0px;
+                    width: 47.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1004</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="49"
+                 data-box-width="284.0"
+                 style="
+                    left: 351.0px;
+                    top: 392.0px;
+                    width: 284.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">BLK WHITE CAP SLEEVE DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="50"
+                 data-box-width="61.0"
+                 style="
+                    left: 923.0px;
+                    top: 389.0px;
+                    width: 61.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25093</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="51"
+                 data-box-width="135.0"
+                 style="
+                    left: 1066.0px;
+                    top: 393.0px;
+                    width: 135.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001212</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="52"
+                 data-box-width="69.0"
+                 style="
+                    left: 1229.0px;
+                    top: 391.0px;
+                    width: 69.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/22/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="53"
+                 data-box-width="16.0"
+                 style="
+                    left: 1489.0px;
+                    top: 393.0px;
+                    width: 16.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="54"
+                 data-box-width="61.0"
+                 style="
+                    left: 1333.0px;
+                    top: 416.0px;
+                    width: 61.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Total</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="55"
+                 data-box-width="22.0"
+                 style="
+                    left: 1487.0px;
+                    top: 415.0px;
+                    width: 22.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">2</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="56"
+                 data-box-width="153.0"
+                 style="
+                    left: 58.0px;
+                    top: 445.0px;
+                    width: 153.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">USPS PéorityMail</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="57"
+                 data-box-width="47.0"
+                 style="
+                    left: 246.0px;
+                    top: 444.0px;
+                    width: 47.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1004</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="58"
+                 data-box-width="281.0"
+                 style="
+                    left: 353.0px;
+                    top: 446.0px;
+                    width: 281.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">BLK WHITE CAP SLEEVE DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="59"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 444.0px;
+                    width: 59.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25009</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="60"
+                 data-box-width="137.0"
+                 style="
+                    left: 1066.0px;
+                    top: 442.0px;
+                    width: 137.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001214</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="61"
+                 data-box-width="68.0"
+                 style="
+                    left: 1229.0px;
+                    top: 445.0px;
+                    width: 68.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/22/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="62"
+                 data-box-width="17.0"
+                 style="
+                    left: 1489.0px;
+                    top: 447.0px;
+                    width: 17.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="63"
+                 data-box-width="45.0"
+                 style="
+                    left: 247.0px;
+                    top: 469.0px;
+                    width: 45.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1005</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="64"
+                 data-box-width="269.0"
+                 style="
+                    left: 352.0px;
+                    top: 470.0px;
+                    width: 269.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">PEASANT TOP JERSEY DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="65"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 468.0px;
+                    width: 59.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25093</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="66"
+                 data-box-width="134.0"
+                 style="
+                    left: 1068.0px;
+                    top: 470.0px;
+                    width: 134.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0990001001214</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="67"
+                 data-box-width="69.0"
+                 style="
+                    left: 1229.0px;
+                    top: 468.0px;
+                    width: 69.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/22/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="68"
+                 data-box-width="16.0"
+                 style="
+                    left: 1489.0px;
+                    top: 471.0px;
+                    width: 16.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="69"
+                 data-box-width="46.0"
+                 style="
+                    left: 247.0px;
+                    top: 493.0px;
+                    width: 46.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1005</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="70"
+                 data-box-width="283.0"
+                 style="
+                    left: 351.0px;
+                    top: 493.0px;
+                    width: 283.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">ROLL SLEEVE SWEATER DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="71"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 492.0px;
+                    width: 59.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25023</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="72"
+                 data-box-width="134.0"
+                 style="
+                    left: 1068.0px;
+                    top: 494.0px;
+                    width: 134.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0990001001215</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="73"
+                 data-box-width="67.0"
+                 style="
+                    left: 1230.0px;
+                    top: 494.0px;
+                    width: 67.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/23/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="74"
+                 data-box-width="17.0"
+                 style="
+                    left: 1489.0px;
+                    top: 495.0px;
+                    width: 17.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="75"
+                 data-box-width="48.0"
+                 style="
+                    left: 246.0px;
+                    top: 516.0px;
+                    width: 48.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1006</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="76"
+                 data-box-width="284.0"
+                 style="
+                    left: 351.0px;
+                    top: 518.0px;
+                    width: 284.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">ROLL SLEEVE SWEATER DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="77"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 517.0px;
+                    width: 59.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25093</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="78"
+                 data-box-width="134.0"
+                 style="
+                    left: 1068.0px;
+                    top: 519.0px;
+                    width: 134.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001215</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="79"
+                 data-box-width="69.0"
+                 style="
+                    left: 1229.0px;
+                    top: 517.0px;
+                    width: 69.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/23/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="80"
+                 data-box-width="16.0"
+                 style="
+                    left: 1489.0px;
+                    top: 520.0px;
+                    width: 16.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="81"
+                 data-box-width="60.0"
+                 style="
+                    left: 1334.0px;
+                    top: 542.0px;
+                    width: 60.0px;
+                    height: 30.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Total</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="82"
+                 data-box-width="304.0"
+                 style="
+                    left: 59.0px;
+                    top: 574.0px;
+                    width: 304.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Order Type: Transfer Pickup</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="83"
+                 data-box-width="175.0"
+                 style="
+                    left: 56.0px;
+                    top: 604.0px;
+                    width: 175.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Shipping Method</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="84"
+                 data-box-width="84.0"
+                 style="
+                    left: 242.0px;
+                    top: 603.0px;
+                    width: 84.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Item ID</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="85"
+                 data-box-width="115.0"
+                 style="
+                    left: 351.0px;
+                    top: 605.0px;
+                    width: 115.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Description</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="86"
+                 data-box-width="60.0"
+                 style="
+                    left: 692.0px;
+                    top: 603.0px;
+                    width: 60.0px;
+                    height: 30.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Style</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="87"
+                 data-box-width="111.0"
+                 style="
+                    left: 791.0px;
+                    top: 605.0px;
+                    width: 111.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Dimension</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="88"
+                 data-box-width="125.0"
+                 style="
+                    left: 924.0px;
+                    top: 606.0px;
+                    width: 125.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Department</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="89"
+                 data-box-width="95.0"
+                 style="
+                    left: 1064.0px;
+                    top: 603.0px;
+                    width: 95.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Order ID</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="90"
+                 data-box-width="152.0"
+                 style="
+                    left: 1230.0px;
+                    top: 604.0px;
+                    width: 152.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Received Date</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="91"
+                 data-box-width="93.0"
+                 style="
+                    left: 1415.0px;
+                    top: 602.0px;
+                    width: 93.0px;
+                    height: 32.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Quantity</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="92"
+                 data-box-width="45.0"
+                 style="
+                    left: 247.0px;
+                    top: 634.0px;
+                    width: 45.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1002</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="93"
+                 data-box-width="290.0"
+                 style="
+                    left: 351.0px;
+                    top: 635.0px;
+                    width: 290.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">COTTON JERSEY TIERED DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="94"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 633.0px;
+                    width: 59.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25005</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="95"
+                 data-box-width="135.0"
+                 style="
+                    left: 1066.0px;
+                    top: 632.0px;
+                    width: 135.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001211</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="96"
+                 data-box-width="67.0"
+                 style="
+                    left: 1230.0px;
+                    top: 634.0px;
+                    width: 67.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/22/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="97"
+                 data-box-width="13.0"
+                 style="
+                    left: 1491.0px;
+                    top: 636.0px;
+                    width: 13.0px;
+                    height: 18.0px;
+                    font-size: 14.040000000000001px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="98"
+                 data-box-width="45.0"
+                 style="
+                    left: 247.0px;
+                    top: 658.0px;
+                    width: 45.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1002</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="99"
+                 data-box-width="290.0"
+                 style="
+                    left: 351.0px;
+                    top: 659.0px;
+                    width: 290.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">COTTONJERSEY TIERED DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="100"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 657.0px;
+                    width: 59.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25005</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="101"
+                 data-box-width="132.0"
+                 style="
+                    left: 1068.0px;
+                    top: 659.0px;
+                    width: 132.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001211</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="102"
+                 data-box-width="70.0"
+                 style="
+                    left: 1228.0px;
+                    top: 657.0px;
+                    width: 70.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/22/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="103"
+                 data-box-width="17.0"
+                 style="
+                    left: 1489.0px;
+                    top: 659.0px;
+                    width: 17.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="104"
+                 data-box-width="44.0"
+                 style="
+                    left: 247.0px;
+                    top: 682.0px;
+                    width: 44.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1004</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="105"
+                 data-box-width="284.0"
+                 style="
+                    left: 351.0px;
+                    top: 682.0px;
+                    width: 284.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">BLK WHITE CAP SLEEVE DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="106"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 681.0px;
+                    width: 59.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25099</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="107"
+                 data-box-width="134.0"
+                 style="
+                    left: 1068.0px;
+                    top: 683.0px;
+                    width: 134.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">0999001001213</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="108"
+                 data-box-width="67.0"
+                 style="
+                    left: 1230.0px;
+                    top: 683.0px;
+                    width: 67.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/22/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="109"
+                 data-box-width="17.0"
+                 style="
+                    left: 1489.0px;
+                    top: 683.0px;
+                    width: 17.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="110"
+                 data-box-width="64.0"
+                 style="
+                    left: 246.0px;
+                    top: 706.0px;
+                    width: 64.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">330401</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="111"
+                 data-box-width="141.0"
+                 style="
+                    left: 352.0px;
+                    top: 707.0px;
+                    width: 141.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Black S Tee Shin</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="112"
+                 data-box-width="67.0"
+                 style="
+                    left: 692.0px;
+                    top: 704.0px;
+                    width: 67.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">330000</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="113"
+                 data-box-width="114.0"
+                 style="
+                    left: 791.0px;
+                    top: 705.0px;
+                    width: 114.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">ColorBLACK</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="114"
+                 data-box-width="39.0"
+                 style="
+                    left: 924.0px;
+                    top: 705.0px;
+                    width: 39.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">730</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="115"
+                 data-box-width="135.0"
+                 style="
+                    left: 1067.0px;
+                    top: 705.0px;
+                    width: 135.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001219</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="116"
+                 data-box-width="67.0"
+                 style="
+                    left: 1230.0px;
+                    top: 706.0px;
+                    width: 67.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/23/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="117"
+                 data-box-width="17.0"
+                 style="
+                    left: 1489.0px;
+                    top: 706.0px;
+                    width: 17.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="118"
+                 data-box-width="60.0"
+                 style="
+                    left: 790.0px;
+                    top: 729.0px;
+                    width: 60.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Sze:S</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="119"
+                 data-box-width="45.0"
+                 style="
+                    left: 247.0px;
+                    top: 754.0px;
+                    width: 45.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1004</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="120"
+                 data-box-width="282.0"
+                 style="
+                    left: 352.0px;
+                    top: 755.0px;
+                    width: 282.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">BLK WHITE CAP SLEEVE ORESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="121"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 753.0px;
+                    width: 59.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25099</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="122"
+                 data-box-width="135.0"
+                 style="
+                    left: 1067.0px;
+                    top: 753.0px;
+                    width: 135.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001222</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="123"
+                 data-box-width="69.0"
+                 style="
+                    left: 1228.0px;
+                    top: 753.0px;
+                    width: 69.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/24/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="124"
+                 data-box-width="17.0"
+                 style="
+                    left: 1489.0px;
+                    top: 755.0px;
+                    width: 17.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="125"
+                 data-box-width="45.0"
+                 style="
+                    left: 247.0px;
+                    top: 779.0px;
+                    width: 45.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1005</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="126"
+                 data-box-width="270.0"
+                 style="
+                    left: 351.0px;
+                    top: 780.0px;
+                    width: 270.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">PEASANT TOP JERSEY DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="127"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 777.0px;
+                    width: 59.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25099</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="128"
+                 data-box-width="133.0"
+                 style="
+                    left: 1068.0px;
+                    top: 779.0px;
+                    width: 133.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001222</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="129"
+                 data-box-width="68.0"
+                 style="
+                    left: 1230.0px;
+                    top: 779.0px;
+                    width: 68.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/24/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="130"
+                 data-box-width="17.0"
+                 style="
+                    left: 1489.0px;
+                    top: 780.0px;
+                    width: 17.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="131"
+                 data-box-width="45.0"
+                 style="
+                    left: 247.0px;
+                    top: 803.0px;
+                    width: 45.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1002</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="132"
+                 data-box-width="292.0"
+                 style="
+                    left: 350.0px;
+                    top: 803.0px;
+                    width: 292.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">COTTON JERSEY TIERED DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="133"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 802.0px;
+                    width: 59.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25005</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="134"
+                 data-box-width="133.0"
+                 style="
+                    left: 1068.0px;
+                    top: 804.0px;
+                    width: 133.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001222</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="135"
+                 data-box-width="70.0"
+                 style="
+                    left: 1229.0px;
+                    top: 802.0px;
+                    width: 70.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/24/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="136"
+                 data-box-width="17.0"
+                 style="
+                    left: 1489.0px;
+                    top: 804.0px;
+                    width: 17.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="137"
+                 data-box-width="67.0"
+                 style="
+                    left: 245.0px;
+                    top: 826.0px;
+                    width: 67.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">330401</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="138"
+                 data-box-width="141.0"
+                 style="
+                    left: 352.0px;
+                    top: 828.0px;
+                    width: 141.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Black 5 Tee Shit</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="139"
+                 data-box-width="67.0"
+                 style="
+                    left: 692.0px;
+                    top: 826.0px;
+                    width: 67.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">330000</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="140"
+                 data-box-width="113.0"
+                 style="
+                    left: 791.0px;
+                    top: 826.0px;
+                    width: 113.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">ColorBLACK</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="141"
+                 data-box-width="39.0"
+                 style="
+                    left: 925.0px;
+                    top: 826.0px;
+                    width: 39.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">730</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="142"
+                 data-box-width="135.0"
+                 style="
+                    left: 1067.0px;
+                    top: 826.0px;
+                    width: 135.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001222</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="143"
+                 data-box-width="70.0"
+                 style="
+                    left: 1229.0px;
+                    top: 826.0px;
+                    width: 70.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/24/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="144"
+                 data-box-width="17.0"
+                 style="
+                    left: 1489.0px;
+                    top: 828.0px;
+                    width: 17.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="145"
+                 data-box-width="60.0"
+                 style="
+                    left: 790.0px;
+                    top: 850.0px;
+                    width: 60.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">52e:5</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="146"
+                 data-box-width="46.0"
+                 style="
+                    left: 247.0px;
+                    top: 876.0px;
+                    width: 46.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1003</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="147"
+                 data-box-width="216.0"
+                 style="
+                    left: 352.0px;
+                    top: 876.0px;
+                    width: 216.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">TIE WAIST SHIRT DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="148"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 874.0px;
+                    width: 59.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25093</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="149"
+                 data-box-width="133.0"
+                 style="
+                    left: 1068.0px;
+                    top: 876.0px;
+                    width: 133.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001223</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="150"
+                 data-box-width="68.0"
+                 style="
+                    left: 1230.0px;
+                    top: 876.0px;
+                    width: 68.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/24/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="151"
+                 data-box-width="16.0"
+                 style="
+                    left: 1490.0px;
+                    top: 876.0px;
+                    width: 16.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="152"
+                 data-box-width="46.0"
+                 style="
+                    left: 247.0px;
+                    top: 900.0px;
+                    width: 46.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1005</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="153"
+                 data-box-width="270.0"
+                 style="
+                    left: 351.0px;
+                    top: 901.0px;
+                    width: 270.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">PEASANT TOP JERSEY DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="154"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 899.0px;
+                    width: 59.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25099</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="155"
+                 data-box-width="134.0"
+                 style="
+                    left: 1068.0px;
+                    top: 901.0px;
+                    width: 134.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001223</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="156"
+                 data-box-width="68.0"
+                 style="
+                    left: 1229.0px;
+                    top: 901.0px;
+                    width: 68.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">5/24/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="157"
+                 data-box-width="17.0"
+                 style="
+                    left: 1489.0px;
+                    top: 901.0px;
+                    width: 17.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="158"
+                 data-box-width="45.0"
+                 style="
+                    left: 247.0px;
+                    top: 925.0px;
+                    width: 45.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1004</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="159"
+                 data-box-width="282.0"
+                 style="
+                    left: 352.0px;
+                    top: 926.0px;
+                    width: 282.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">DLK WHITE CAP SLEEVE ORESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="160"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 924.0px;
+                    width: 59.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25099</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="161"
+                 data-box-width="134.0"
+                 style="
+                    left: 1066.0px;
+                    top: 926.0px;
+                    width: 134.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">0999001001223</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="162"
+                 data-box-width="67.0"
+                 style="
+                    left: 1230.0px;
+                    top: 925.0px;
+                    width: 67.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/24/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="163"
+                 data-box-width="17.0"
+                 style="
+                    left: 1489.0px;
+                    top: 925.0px;
+                    width: 17.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="164"
+                 data-box-width="45.0"
+                 style="
+                    left: 247.0px;
+                    top: 949.0px;
+                    width: 45.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1004</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="165"
+                 data-box-width="283.0"
+                 style="
+                    left: 351.0px;
+                    top: 949.0px;
+                    width: 283.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">BLK WHITE CAP SLEEVE DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="166"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 948.0px;
+                    width: 59.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25099</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="167"
+                 data-box-width="135.0"
+                 style="
+                    left: 1067.0px;
+                    top: 950.0px;
+                    width: 135.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">0999001001228</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="168"
+                 data-box-width="70.0"
+                 style="
+                    left: 1229.0px;
+                    top: 948.0px;
+                    width: 70.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/24/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="169"
+                 data-box-width="16.0"
+                 style="
+                    left: 1489.0px;
+                    top: 950.0px;
+                    width: 16.0px;
+                    height: 19.0px;
+                    font-size: 14.82px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="170"
+                 data-box-width="60.0"
+                 style="
+                    left: 1335.0px;
+                    top: 971.0px;
+                    width: 60.0px;
+                    height: 30.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Total</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="171"
+                 data-box-width="31.0"
+                 style="
+                    left: 1478.0px;
+                    top: 971.0px;
+                    width: 31.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">12</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="172"
+                 data-box-width="149.0"
+                 style="
+                    left: 57.0px;
+                    top: 1000.0px;
+                    width: 149.0px;
+                    height: 27.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">UPS Next Day Air</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="173"
+                 data-box-width="44.0"
+                 style="
+                    left: 247.0px;
+                    top: 1002.0px;
+                    width: 44.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1002</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="174"
+                 data-box-width="290.0"
+                 style="
+                    left: 351.0px;
+                    top: 1003.0px;
+                    width: 290.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">COTTONJERSEY TIERED DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="175"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 1000.0px;
+                    width: 59.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25005</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="176"
+                 data-box-width="133.0"
+                 style="
+                    left: 1068.0px;
+                    top: 1002.0px;
+                    width: 133.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001225</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="177"
+                 data-box-width="67.0"
+                 style="
+                    left: 1230.0px;
+                    top: 1002.0px;
+                    width: 67.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/24/15</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="178"
+                 data-box-width="14.0"
+                 style="
+                    left: 1490.0px;
+                    top: 1005.0px;
+                    width: 14.0px;
+                    height: 17.0px;
+                    font-size: 13.26px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="179"
+                 data-box-width="45.0"
+                 style="
+                    left: 247.0px;
+                    top: 1027.0px;
+                    width: 45.0px;
+                    height: 23.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1003</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="180"
+                 data-box-width="217.0"
+                 style="
+                    left: 351.0px;
+                    top: 1028.0px;
+                    width: 217.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">TIE WAIST SHIRT DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="181"
+                 data-box-width="59.0"
+                 style="
+                    left: 924.0px;
+                    top: 1026.0px;
+                    width: 59.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25099</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="182"
+                 data-box-width="134.0"
+                 style="
+                    left: 1066.0px;
+                    top: 1027.0px;
+                    width: 134.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001225</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="183"
+                 data-box-width="69.0"
+                 style="
+                    left: 1229.0px;
+                    top: 1026.0px;
+                    width: 69.0px;
+                    height: 25.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/24/15</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="184"
+                 data-box-width="16.0"
+                 style="
+                    left: 1489.0px;
+                    top: 1027.0px;
+                    width: 16.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="185"
+                 data-box-width="61.0"
+                 style="
+                    left: 1335.0px;
+                    top: 1050.0px;
+                    width: 61.0px;
+                    height: 29.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Total</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="186"
+                 data-box-width="23.0"
+                 style="
+                    left: 1486.0px;
+                    top: 1050.0px;
+                    width: 23.0px;
+                    height: 26.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">2</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="187"
+                 data-box-width="150.0"
+                 style="
+                    left: 59.0px;
+                    top: 1080.0px;
+                    width: 150.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">USPS Parcel Post</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="188"
+                 data-box-width="45.0"
+                 style="
+                    left: 247.0px;
+                    top: 1080.0px;
+                    width: 45.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1004</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="189"
+                 data-box-width="283.0"
+                 style="
+                    left: 351.0px;
+                    top: 1080.0px;
+                    width: 283.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">BLK WHITE CAP SLEEVE DRESS</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="190"
+                 data-box-width="62.0"
+                 style="
+                    left: 922.0px;
+                    top: 1077.0px;
+                    width: 62.0px;
+                    height: 28.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">25099</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="191"
+                 data-box-width="133.0"
+                 style="
+                    left: 1068.0px;
+                    top: 1080.0px;
+                    width: 133.0px;
+                    height: 21.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">0999001001226</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="192"
+                 data-box-width="71.0"
+                 style="
+                    left: 1228.0px;
+                    top: 1079.0px;
+                    width: 71.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">8/24/16</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="193"
+                 data-box-width="18.0"
+                 style="
+                    left: 1488.0px;
+                    top: 1080.0px;
+                    width: 18.0px;
+                    height: 22.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">1</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="194"
+                 data-box-width="177.0"
+                 style="
+                    left: 42.0px;
+                    top: 1108.0px;
+                    width: 177.0px;
+                    height: 20.0px;
+                    font-size: 15.600000000000001px;
+                 "><span class="fit-text">Run Doe: 8025/96 3:01 PM</span></div>
+            
+            <div class="text-block"
+                 data-detection-id="195"
+                 data-box-width="86.0"
+                 style="
+                    left: 1447.0px;
+                    top: 1106.0px;
+                    width: 86.0px;
+                    height: 24.0px;
+                    font-size: 16.0px;
+                 "><span class="fit-text">Page 1 of 2</span></div>
+            
+    </div>
+    <script>
+        document.querySelectorAll(".text-block").forEach((block) => {
+            const text = block.querySelector(".fit-text");
+            const availableWidth = Number(block.dataset.boxWidth);
+            const textWidth = text.getBoundingClientRect().width;
+            if (textWidth > availableWidth && textWidth > 0) {
+                text.style.transform = `scaleX(${availableWidth / textWidth})`;
+            }
+        });
+    </script>
+</body>
+</html>

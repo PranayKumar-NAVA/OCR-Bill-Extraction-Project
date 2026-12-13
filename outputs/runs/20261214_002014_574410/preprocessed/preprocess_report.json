@@ -1,0 +1,69 @@
+[
+  {
+    "file": "Image1.jpg",
+    "scale": 0.684,
+    "skew_deg": 0.0,
+    "steps": [
+      "downscale",
+      "sharpen"
+    ],
+    "time_ms": 409.0,
+    "median_brightness": 255.0,
+    "dyn_range": 213.0,
+    "unevenness": 0.0,
+    "blur_var": 1942.773,
+    "text_blur_var": 295.131,
+    "text_contrast": 87.0,
+    "noise_sigma": 0.42
+  },
+  {
+    "file": "Image2.jpg",
+    "scale": 0.684,
+    "skew_deg": 0.0,
+    "steps": [
+      "downscale"
+    ],
+    "time_ms": 301.3,
+    "median_brightness": 255.0,
+    "dyn_range": 243.0,
+    "unevenness": 0.0,
+    "blur_var": 3001.255,
+    "text_blur_var": 838.042,
+    "text_contrast": 95.0,
+    "noise_sigma": 0.695
+  },
+  {
+    "file": "Image3.png",
+    "scale": 3.0,
+    "skew_deg": 0.0,
+    "steps": [
+      "upscale",
+      "contrast",
+      "sharpen"
+    ],
+    "time_ms": 325.6,
+    "median_brightness": 255.0,
+    "dyn_range": 123.0,
+    "unevenness": 0.0,
+    "blur_var": 265.849,
+    "text_blur_var": 92.213,
+    "text_contrast": 55.0,
+    "noise_sigma": 0.127
+  },
+  {
+    "file": "Image4.jpg",
+    "scale": 0.684,
+    "skew_deg": 0.0,
+    "steps": [
+      "downscale"
+    ],
+    "time_ms": 357.1,
+    "median_brightness": 255.0,
+    "dyn_range": 232.0,
+    "unevenness": 0.0,
+    "blur_var": 2419.772,
+    "text_blur_var": 586.333,
+    "text_contrast": 91.0,
+    "noise_sigma": 0.548
+  }
+]
