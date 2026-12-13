@@ -13,24 +13,37 @@ A Python pipeline for preprocessing document images, detecting text with open-so
 
 Each pipeline run is stored in a new timestamped directory under `outputs/runs/`; results from previous runs are not overwritten.
 
-## Project structure
 
-| Path | Purpose |
-|---|---|
-| `data/raw/` | Original document images |
-| `groundtruths/Test_groundtruths/` | Reference OCR text |
-| `groundtruths/Json_groundtruths/` | Reference structured/table JSON |
-| `outputs/runs/<RUN_ID>/` | Timestamped outputs for each pipeline run |
-| `src/preprocess.py` | Adaptive image preprocessing |
-| `src/ocr.py` | OCR engines and detection outputs |
-| `src/layout.py` | Detection normalization and grouping |
-| `src/extract.py` | Geometric table/field candidates |
-| `src/export.py` | Positioned HTML export |
-| `testing/evaluate-ocr.py` | OCR text evaluation |
-| `testing/compare-json.py` | Structured/table evaluation |
-| `OCR_BASICS.md` | Beginner guide to OCR and the engines |
-| `pipeline.py` | Runs all pipeline stages in sequence |
-| `requirements.txt` | Python dependencies |
+## Project Structure
+
+```text
+OCR-Bill-Extraction-Project/
+│
+├── data/
+│   ├── raw/                  # Original document images
+│   └── groundtruths/
+│       ├── Test_groundtruths/  # Reference OCR text
+│       └── Json_groundtruths/  # Reference structured/table JSON
+│
+├── outputs/
+│   └── runs/                 # Timestamped pipeline outputs
+│
+├── src/
+│   ├── preprocess.py         # Adaptive image preprocessing
+│   ├── ocr.py                # OCR engines and detection outputs
+│   ├── layout.py             # Detection normalization and grouping
+│   ├── extract.py            # Geometric table/field candidates
+│   └── export.py             # Positioned HTML export
+│
+├── testing/
+│   ├── evaluate-ocr.py       # OCR text evaluation
+│   └── compare-json.py       # Structured/table evaluation
+│
+├── OCR_BASICS.md             # Beginner guide to OCR and engines
+├── pipeline.py               # Runs all stages in sequence
+└── requirements.txt          # Python dependencies
+```
+
 
 
 ## Setup
