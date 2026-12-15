@@ -8,7 +8,7 @@ A Python pipeline for preprocessing document images, detecting text with open-so
 2. Preprocess the images.
 3. Detect text with RapidOCR, PaddleOCR, and EasyOCR.
 4. Analyze and group the OCR results by layout.
-5. Generate structured JSON candidates.
+5. Generate structured JSON  using extraction.
 6. Export positioned HTML views.
 
 Each pipeline run is stored in a new timestamped directory under `outputs/runs/`; results from previous runs are not overwritten.
